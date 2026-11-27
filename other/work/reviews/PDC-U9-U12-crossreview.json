@@ -1,0 +1,282 @@
+{
+ "PDC-23": {
+  "total_flow_m3_per_min": 7.0,
+  "residence_time_min": 5.0,
+  "x1_steady_from_specified_flows_pct": 3.96,
+  "disturbance_gain_qB_over_q": 0.98,
+  "valve_gain_consistent": 0.03842
+ },
+ "PDC-24": {
+  "omega_u": 0.34641,
+  "K_u": 210.52632,
+  "P_u": 18.13799,
+  "root_table": {
+   "125": {
+    "real_root": -0.5362,
+    "complex_re": -0.0319,
+    "complex_im": 0.29116,
+    "period_min": 21.58016,
+    "amplitude_ratio_per_cycle": 0.50236,
+    "real_root_time_constant_min": 1.86498
+   },
+   "150": {
+    "real_root": -0.55726,
+    "complex_re": -0.02137,
+    "complex_im": 0.3094,
+    "period_min": 20.30771,
+    "amplitude_ratio_per_cycle": 0.64795,
+    "real_root_time_constant_min": 1.79448
+   },
+   "210.5": {
+    "real_root": -0.59998,
+    "complex_re": -1e-05,
+    "complex_im": 0.3464,
+    "period_min": 18.13875,
+    "amplitude_ratio_per_cycle": 0.99985,
+    "real_root_time_constant_min": 1.66671
+   },
+   "250": {
+    "real_root": -0.62358,
+    "complex_re": 0.01179,
+    "complex_im": 0.36683,
+    "period_min": 17.12819,
+    "amplitude_ratio_per_cycle": 1.2238,
+    "real_root_time_constant_min": 1.60364
+   }
+  },
+  "dominant_Re_monotonic_increasing_in_Kc": true,
+  "offsets": {
+   "0": {
+    "x3_final_pct": 4.98,
+    "valve_final_pct_open": 50.0
+   },
+   "10": {
+    "x3_final_pct": 4.71014,
+    "valve_final_pct_open": 42.89855
+   },
+   "50": {
+    "x3_final_pct": 4.33793,
+    "valve_final_pct_open": 33.10345
+   },
+   "100": {
+    "x3_final_pct": 4.20417,
+    "valve_final_pct_open": 29.58333
+   }
+  },
+  "Kc250_linear": {
+   "x3_min_pct_t400_500": -18.95516,
+   "x3_max_pct_t400_500": 29.59087,
+   "valve_signal_min_t400_500": -6347.71818,
+   "valve_signal_max_t400_500": 5788.79015
+  },
+  "Kc250_clipped": {
+   "x3_min_pct_t400_500": 3.93349,
+   "x3_max_pct_t400_500": 4.27534,
+   "valve_signal_min_t400_500": -0.0,
+   "valve_signal_max_t400_500": 100.0
+  }
+ },
+ "PDC-25": {
+  "regulator": {
+   "50": {
+    "peak_x3_pct": 4.42009,
+    "max_Re_root": -0.01406,
+    "slow_time_scale_min": 71.14848,
+    "valve_min_pct": 24.24026,
+    "valve_final_pct": 24.24026
+   },
+   "20": {
+    "peak_x3_pct": 4.40295,
+    "max_Re_root": -0.03927,
+    "slow_time_scale_min": 25.46336,
+    "valve_min_pct": 20.66878,
+    "valve_final_pct": 24.21053
+   },
+   "10": {
+    "peak_x3_pct": 4.38033,
+    "max_Re_root": -0.04048,
+    "slow_time_scale_min": 24.70415,
+    "valve_min_pct": 13.56342,
+    "valve_final_pct": 24.21053
+   },
+   "7.5": {
+    "peak_x3_pct": 4.36795,
+    "max_Re_root": -0.02581,
+    "slow_time_scale_min": 38.74392,
+    "valve_min_pct": 9.31931,
+    "valve_final_pct": 24.21126
+   }
+  },
+  "servo": {
+   "50": {
+    "valve_peak_pct": 101.23298,
+    "valve_final_pct": 76.29141,
+    "x3_peak_pct": 4.99885
+   },
+   "20": {
+    "valve_peak_pct": 105.20923,
+    "valve_final_pct": 76.31579,
+    "x3_peak_pct": 5.13733
+   },
+   "10": {
+    "valve_peak_pct": 115.16643,
+    "valve_final_pct": 76.31579,
+    "x3_peak_pct": 5.41285
+   },
+   "7.5": {
+    "valve_peak_pct": 123.04521,
+    "valve_final_pct": 76.31753,
+    "x3_peak_pct": 5.57741
+   }
+  },
+  "valve_final_regulator_formula": 24.21053,
+  "valve_final_servo_formula": 76.31579
+ },
+ "PDC-26": {
+  "regulator": {
+   "0": {
+    "max_Re_root": -0.02581,
+    "dominant_root_imag": 0.19107,
+    "all_roots": [
+     "(-0.4179+0j)",
+     "(-0.0258+0.1911j)",
+     "(-0.0258-0.1911j)",
+     "(-0.1304+0j)"
+    ],
+    "peak_x3_pct": 4.36795,
+    "valve_min_pct": 9.31931
+   },
+   "5": {
+    "max_Re_root": -0.06375,
+    "dominant_root_imag": 0.11407,
+    "all_roots": [
+     "(-0.2363+0.2507j)",
+     "(-0.2363-0.2507j)",
+     "(-0.0637+0.1141j)",
+     "(-0.0637-0.1141j)"
+    ],
+    "peak_x3_pct": 4.27724,
+    "valve_min_pct": 21.24241
+   },
+   "10": {
+    "max_Re_root": -0.04201,
+    "dominant_root_imag": 0.08644,
+    "all_roots": [
+     "(-0.258+0.391j)",
+     "(-0.258-0.391j)",
+     "(-0.042+0.0864j)",
+     "(-0.042-0.0864j)"
+    ],
+    "peak_x3_pct": 4.22269,
+    "valve_min_pct": 22.30324
+   },
+   "20": {
+    "max_Re_root": -0.02608,
+    "dominant_root_imag": 0.06718,
+    "all_roots": [
+     "(-0.2739+0.5614j)",
+     "(-0.2739-0.5614j)",
+     "(-0.0261+0.0672j)",
+     "(-0.0261-0.0672j)"
+    ],
+    "peak_x3_pct": 4.17659,
+    "valve_min_pct": 22.5033
+   }
+  },
+  "servo_derivative_on_measurement": {
+   "0": {
+    "peak_x3_pct": 4.78871,
+    "t_peak_after_step_min": 18.89
+   },
+   "5": {
+    "peak_x3_pct": 4.65952,
+    "t_peak_after_step_min": 22.6
+   },
+   "10": {
+    "peak_x3_pct": 4.6513,
+    "t_peak_after_step_min": 29.8
+   },
+   "20": {
+    "peak_x3_pct": 4.67574,
+    "t_peak_after_step_min": 39.76
+   }
+  }
+ },
+ "PDC-27": {
+  "K_tilde": 3.0,
+  "PB_pct": 33.33333,
+  "error_for_full_travel_degC": 40.0,
+  "K_tilde_0_400C_span": 10.0
+ },
+ "PDC-28": {
+  "AR": 3.16228,
+  "phi_rad": -2.29255,
+  "phi_check_angle_unwrapped": -8.57573,
+  "time_shift_min": 11.46273,
+  "tank_amp_wtau_0.1": 9.95037,
+  "tank_lag_deg_wtau_0.1": 5.71059,
+  "tank_amp_wtau_1": 7.07107,
+  "tank_lag_deg_wtau_1": 45.0,
+  "tank_amp_wtau_10": 0.99504,
+  "tank_lag_deg_wtau_10": 84.28941,
+  "period_in_residence_times_wtau_0.1": 62.83185,
+  "integrator_formula_max_error": 0.0,
+  "simulated_settled_amplitude": 3.16228
+ },
+ "PDC-29": {
+  "peak_wT": 0.95917,
+  "peak_AR_over_K": 2.55155,
+  "numeric_peak_wT": 0.9594,
+  "numeric_peak_AR": 2.55155,
+  "phase_at_wT1_deg_all_zeta": [
+   -90.0,
+   -90.0,
+   -90.0
+  ],
+  "corner_AR_over_K_first_order": 0.70711
+ },
+ "PDC-30": {
+  "omega_c": 0.34641,
+  "AR_over_Kc_at_wc": 0.00475,
+  "K_u": 210.52632,
+  "P_u": 18.13799
+ },
+ "PDC-31": {
+  "gain_0.1": {
+   "omega_c": 0.87581,
+   "AR_at_wc": 0.49807,
+   "GM": 2.00776,
+   "omega_gc": 0.38891,
+   "phase_at_wgc_rad": -2.24076,
+   "PM_rad": 0.90084,
+   "PM_deg": 51.61415,
+   "delta_td_max_min": 2.31631
+  },
+  "gain_0.01": {
+   "omega_c": 0.87581,
+   "AR_at_wc": 0.04981,
+   "GM": 20.07756,
+   "omega_gc": 0.03751,
+   "phase_at_wgc_rad": -1.63458,
+   "PM_rad": 1.50702,
+   "PM_deg": 86.3456,
+   "delta_td_max_min": 40.17266
+  },
+  "magnitude_monotonic_decreasing_K0.1": true,
+  "check_phase_at_wgc_with_extra_delay_rad": -3.14159,
+  "source_numbers_reproduced_with_0.1_not_0.01": true,
+  "P_three_tanks_Kc_for_GM2": 105.26316
+ },
+ "PDC-32": {
+  "150": {
+   "N_clockwise": -0.0,
+   "P": 0,
+   "Z_from_roots": 0
+  },
+  "250": {
+   "N_clockwise": 2.0,
+   "P": 0,
+   "Z_from_roots": 2
+  }
+ }
+}

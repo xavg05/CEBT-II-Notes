@@ -40,7 +40,7 @@ Solving $\phi=-\pi$ numerically gives $\omega_c=0.876\ \mathrm{rad/min}$ with $|
 
 $$\Delta t_{d,\max}=\frac{0.901}{0.389}=2.3\ \mathrm{min}.$$
 
-So the 2 min of dead time already present could roughly double before the loop oscillated without decay.
+So the 2 min of dead time already present could more than double, to about 4.3 min, before the loop oscillated without decay.
 
 ## Motivation and explanation
 

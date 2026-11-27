@@ -8,7 +8,7 @@ When a plant has several control loops, a move made by one controller usually di
 
 ## Intuition
 
-A feed is heated and then flashed in a separator. One loop holds feed flow, one holds flash temperature with steam, one holds pressure with the vapour valve and one holds level with the liquid valve. If the feed flow setpoint is raised accidentally, more cool feed enters, so the vessel temperature drops. The temperature controller adds steam, which vaporises more feed. Meanwhile the extra flow may raise the pressure, while the lower temperature lowers it through vapour–liquid equilibrium, and the pressure controller reacts. All of this changes the liquid inventory, so the level controller acts too. One upset sets four controllers working against and through each other.
+A feed is heated and then flashed in a separator. One loop holds feed flow, one holds flash temperature with steam, one holds pressure with the vapour valve and one holds level with the liquid valve. If the feed flow setpoint is raised accidentally, more cool feed enters, so the vessel temperature drops. The temperature controller adds steam, which vaporises more feed. Meanwhile the extra flow may raise the pressure, while the lower temperature lowers it through vapour–liquid equilibrium, and the pressure controller reacts. All of this changes the liquid inventory, so the level controller acts too. One upset sets four controllers working against and through each other. The same question of which manipulated variable to pair with which controlled variable arises even for a single loop: column top pressure, for example, could be held by condenser coolant or by the vapour product flow.
 
 ## Derivation
 

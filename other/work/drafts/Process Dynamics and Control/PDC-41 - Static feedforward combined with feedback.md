@@ -54,7 +54,7 @@ The offset is 1/3, the proportional-control result $1/(1+K_cK_p)$.
 
 **Why the peak is lower with feedforward.** The feedforward compensator does not wait for an error. Feedback alone must first see the error grow before it can act, so the full disturbance enters the slow loop. With feedforward, the correction starts at the same instant as the disturbance.
 
-**Stability is unchanged.** Both cases share the characteristic equation $20s+3=0$, a single pole at $-0.15$. Feedforward changed the numerator of the regulator transfer function, not its denominator.
+**Stability is unchanged.** Both cases share the characteristic equation $20s+3=0$, a single pole at $-0.15$. The $(10s+1)$ factor, and the $e^{-t/10}$ term, belong to the disturbance path outside the loop, so they are the same with or without feedforward. Feedforward changed the numerator of the regulator transfer function, not its denominator.
 
 **When static is enough.** Static feedforward works well when the disturbance and process paths have similar dynamics, or when feedback can handle the short transient. It is less sensitive to modelling errors in the dynamics, because it uses only steady gains, which are usually known better than time constants.
 

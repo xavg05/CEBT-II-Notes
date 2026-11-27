@@ -57,7 +57,7 @@ The integral term is a memory of past error. While the output sits above setpoin
 
 For the 1 % step in $`x_B`$ with $`K_c=50`$ % open/%, every curve returns to 4 %, unlike the proportional responses. The valve settles near 24.2 % open in each case, because zero error requires $`0.038v_s'=-0.98\times1`$, giving $`v_s'=-25.8`$ percentage points. This endpoint is fixed by the process, not by the tuning. The tuning decides how the loop gets there:
 
-| $`\tau_I`$ (min) | Peak $`x_3`$ (%) | Slowest closed-loop decay rate, $`\max\mathrm{Re}(p)`$ ($`\mathrm{min^{-1}}`$) |
+| $`\tau_I`$ (min) | Peak $`x_3`$ (%) | Dominant pole real part, $`\max\mathrm{Re}(p)`$ ($`\mathrm{min^{-1}}`$) |
 |---|---|---|
 | 50 | 4.42 | $`-0.014`$ |
 | 20 | 4.40 | $`-0.039`$ |

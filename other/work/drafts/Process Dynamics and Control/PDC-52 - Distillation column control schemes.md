@@ -33,7 +33,7 @@ A column must satisfy two balances at once. The material balance sets how much p
 **Choosing between them.** Both schemes give the same steady state, so the decision rests on transient behaviour.
 
 - If significant material-balance disturbances are expected, such as changes in feed composition or flow, the energy balance scheme is favoured.
-- If the reflux ratio $R/D$ is large, the distillate is a small stream. In the energy balance scheme it may then be too small to control the drum level, because a small valve range cannot absorb a large upset in the drum inflow. The material balance scheme, which uses the large reflux stream for level, is favoured. For low $R/D$ the energy balance scheme is favoured. The general rule is to use the largest available stream to control a level, so that its valve does not saturate.
+- If the reflux ratio $L/D$ is large, the distillate is a small stream. In the energy balance scheme it may then be too small to control the drum level, because a small valve range cannot absorb a large upset in the drum inflow. The material balance scheme, which uses the large reflux stream for level, is favoured. For low $L/D$ the energy balance scheme is favoured. The general rule is to use the largest available stream to control a level, so that its valve does not saturate.
 - Specifications on the cut can also decide the choice.
 
 A dynamic comparison using first-order-plus-dead-time models and the IAE criterion found that the energy balance scheme performs better for a feed-composition disturbance (regulator), while the material balance scheme performs better for a distillate setpoint change (servo). The best design depends on which disturbances matter.

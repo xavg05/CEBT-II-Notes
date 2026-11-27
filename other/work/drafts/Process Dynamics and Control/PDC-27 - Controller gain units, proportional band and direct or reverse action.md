@@ -46,7 +46,7 @@ Rather than carry negative gains, one may keep $K_c>0$ and insert a $-1$ block (
 
 ## Link to other topics
 
-Direct action returns in level control, where a high level calls for more outflow. The process gain sign is the first entry of the steady-state gain matrix used to pair variables in multivariable plants.
+Direct action returns in level control, where a high level calls for more outflow. Process gains, with their signs, are the entries of the steady-state gain matrix used to pair variables in multivariable plants.
 
 ## Conclusion
 

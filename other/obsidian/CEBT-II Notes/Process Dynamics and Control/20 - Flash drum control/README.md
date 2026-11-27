@@ -4,7 +4,7 @@
 
 Choose pressure, rate and level pairings for adiabatic and heated flash drums so that each valve acts directly on its variable.
 
-Author verification is complete; independent cross-review is pending. These short notes remain separate pending a requested merge group.
+Author verification and independent cross-review are complete. These short notes remain separate pending a requested merge group.
 
 - [PDC-49: Control of an adiabatic flash drum](<PDC-49 - Control of an adiabatic flash drum.md>)
 - [PDC-50: Control of a non-adiabatic flash](<PDC-50 - Control of a non-adiabatic flash.md>)

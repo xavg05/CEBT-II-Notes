@@ -8,7 +8,7 @@ Where things go (full layout in CLAUDE.md, "Folder layout"): `notes/<NN - subjec
 
 **Current status, 22 October 2026:** all 192 supplied-source short notes are written and reviewed: ET-01–43, AB-01–57, RE-01–27, SEP-01–43 and PDC-01–22. ET and AB retain their 12 and 17 authorised complete sections. RE, SEP and PDC remain short notes awaiting Xavier's merge groups. AB-U13 retains its external-source supplementation qualification, and AB-57 remains optional. RE sections 1–6 and PDC chapters 1–2 are the supplied scope, not the complete courses. Current evidence is recorded on [BOARD](other/work/BOARD.md), in [the ET/AB final review](other/work/FINAL-DELIVERY.md), and in [RE-U2's closure review](other/work/reviews/RE-U2-cross-review-20261022.md). Historical inventories and production recommendations below do not override this status.
 
-**Update, 27 November 2026:** PDC chapters 3–5 and a Nichols chart were supplied. PDC-23–53 (units U9–U21, topics 09–21, labels 72–140) are written and author-verified by Claude; independent cross-review is pending. PDC now covers the full course outline. Record: [PDC-chapters3-5](other/work/progress/PDC-chapters3-5.md).
+**Update, 27 November 2026:** PDC chapters 3–5 and a Nichols chart were supplied. PDC-23–53 (units U9–U21, topics 09–21, labels 72–140) are written by Claude and independently cross-reviewed (three reviews in other/work/reviews/PDC-U9-U12, -U13-U15, -U16-U21; all findings fixed). PDC now covers the full course outline. Record: [PDC-chapters3-5](other/work/progress/PDC-chapters3-5.md).
 
 ## Current note format — 22 October 2026
 

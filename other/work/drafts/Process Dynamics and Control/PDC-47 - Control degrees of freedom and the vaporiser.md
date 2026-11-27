@@ -14,7 +14,7 @@ Each valve is a knob. With three knobs one can hold three things, no more. Choos
 
 ![Steam-heated vaporiser with liquid feed F, vapour product G, liquid volume V_L and heat input Q_H](../figs/PDC-47-vaporiser.png)
 
-**Step 1: list candidate controlled variables.** Feed rate, product rate, pressure, temperature and liquid level. A single-component feed at vapour–liquid equilibrium has one thermodynamic degree of freedom ($F=C-P+2=1-2+2$), so pressure and temperature are not independent. That leaves four candidates. There are three valves: feed, vapour and steam.
+**Step 1: list candidate controlled variables.** Feed rate, product rate, pressure, temperature and liquid level. A single-component feed at vapour–liquid equilibrium has one thermodynamic degree of freedom (phase-rule degrees of freedom $C-P+2=1-2+2=1$), so pressure and temperature are not independent. That leaves four candidates. There are three valves: feed, vapour and steam.
 
 **Step 2: write the balances.** With liquid and vapour volumes $V_L$, $V_G$, densities $\rho_L$, $\rho_G$, specific internal energies $\hat U_L$, $\hat U_G$, feed enthalpy $\hat H_F$, vapour enthalpy $\hat H_G$, mass flows $F$, $G$ and heat input $Q_H$:
 

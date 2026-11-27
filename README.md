@@ -5,7 +5,7 @@ Lecture notes in chronological topic folders. As of 22 October 2026, all 192 sho
 - [Equilibrium Thermodynamics](<notes/02 - Equilibrium Thermodynamics/README.md>) — 12 topics, 43 small notes.
 - [Advanced Biotechnology](<notes/01 - Advanced Biotechnology/README.md>) — 17 topics, 57 small notes, including optional condensates.
 - [Reaction Engineering II](<notes/04 - Reaction Engineering II/README.md>) — 11 topics, 27 reviewed small notes, RE-01–27; supplied sections 1–6. Sections 7 and 8 await sources.
-- [Process Dynamics and Control](<notes/03 - Process Dynamics and Control/README.md>) — 21 topics, PDC-01–53; chapters 1–5. PDC-01–22 reviewed; PDC-23–53 author-verified, cross-review pending.
+- [Process Dynamics and Control](<notes/03 - Process Dynamics and Control/README.md>) — 21 topics, PDC-01–53 reviewed; chapters 1–5.
 - [Separations II](<notes/05 - Separations II/README.md>) — 4 topics, SEP-01–43 reviewed; four supplied handouts.
 - [Extras](notes/extras/) — supervision example-sheet write-ups and other supplementary notes.
 - [All notes](notes/README.md).

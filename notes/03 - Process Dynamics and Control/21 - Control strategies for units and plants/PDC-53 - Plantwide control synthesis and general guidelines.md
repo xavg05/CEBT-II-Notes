@@ -22,7 +22,7 @@ Each unit's scheme assumes its inlet streams are set by someone else. When units
 **General guidelines.**
 
 1. *Set objectives from the design intent.* The control system serves the process purpose, so its objectives come from what the process was designed to do.
-2. *Flows do not just happen.* Each flow needs a control valve, a pump or a continuity path that determines it.
+2. *Flows do not just happen.* Each flow needs a control valve (or a metering, positive-displacement pump) or a continuity path that determines it.
 3. *Cause and effect.* Each manipulated variable must affect the controlled variable it is paired with.
 4. *Mass balances must balance.* Most inventories are non-self-regulating (integrating), so a level or pressure controller must keep each within safe limits; otherwise an imbalance accumulates.
 5. *Junctions.* Where $`n`$ streams join, only $`n-1`$ can be flow-controlled; the last is fixed by the balance at the junction.

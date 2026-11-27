@@ -65,7 +65,7 @@ Write $`G^*_{II}=G_{cII}G_{pII}/(1+G_{cII}G_{pII}G_{mII})`$ for the inner servo 
 ```
 
 
-It is common to all three responses. Stability of the whole cascade requires both this equation and the inner one to have all roots in the left half-plane.
+It is common to all three responses. Clearing fractions, the closed-loop poles of the cascade are the roots of $`1+G_{cII}G_{pII}G_{mII}+G_{cI}G_{cII}G_{pII}G_{pI}G_{mI}=0`$. The inner equation must also have all its roots in the left half-plane, because the inner loop runs on its own whenever the primary controller is in manual, and because the outer-loop frequency analysis assumes that the block $`G^*_{II}`$ it contains is stable.
 
 ## Motivation and explanation
 
@@ -73,9 +73,11 @@ It is common to all three responses. Stability of the whole cascade requires bot
 
 **Requirements.** Cascade helps only if the secondary variable responds to the manipulated variable much faster than the primary does, if the important disturbance enters the inner loop, and if the secondary measurement is reliable. A useful rule is that the inner loop should be several times faster than the outer, so that the primary controller sees it almost as a static gain.
 
-**Offset in the inner loop does not matter.** The secondary controller is often proportional-only. Its offset means the jacket temperature does not quite reach the requested value, but the primary controller, with integral action, simply asks for a different setpoint until $`T_1`$ is right. Only the primary variable needs zero offset.
+**Offset in the inner loop does not matter.** The secondary controller may be proportional-only, as in the example of the next note. Its offset means the jacket temperature does not quite reach the requested value, but the primary controller, with integral action, simply asks for a different setpoint until $`T_1`$ is right. Only the primary variable needs zero offset.
 
 **Practical order.** Tune and close the inner loop first, then tune the outer loop with the inner loop in automatic. If the inner loop is switched to manual, the primary controller loses its means of acting.
+
+**One of several enhancements.** Each extension of single-loop feedback answers a specific weakness. Cascade and feedforward both address slow feedback dynamics, by a new output measurement and a new input (disturbance) measurement respectively. Gain scheduling handles process dynamics that change with operating point. Inferential control replaces a missing on-line sensor with a model-based estimate. Level control adopts a different objective, averaging rather than tight control. Model predictive control handles complex multivariable dynamics with a new algorithm. Cascade, nonlinear, inferential and level control keep the standard PID algorithm, while feedforward and predictive control need a new one.
 
 **Different topologies.** The jacketed reactor differs in detail from the textbook block diagram, because the jacket and reactor interact thermally. The design route is unchanged: model the inner closed loop, then design the outer loop around it.
 

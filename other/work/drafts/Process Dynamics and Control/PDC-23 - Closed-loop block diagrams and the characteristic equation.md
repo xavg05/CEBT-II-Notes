@@ -40,7 +40,7 @@ $$\bar y=\frac{G_cG_vG_p}{1+G_cG_vG_pG_m}\bar y_{sp}+\frac{G_d}{1+G_cG_vG_pG_m}\
 
 *Reason:* the output appears on both sides because it is fed back. Collecting it gives the factor $1+G_cG_vG_pG_m$; division is the only algebra required. Each numerator is the product of blocks on the direct path from that input to $y$; the denominator is one plus the product round the loop. The rule works for any single loop and is a quick check on longer eliminations.
 
-**Step 4: identify the characteristic equation.** Both transfer functions share the denominator. Its zeros are the closed-loop poles:
+**Step 4: identify the characteristic equation.** Both transfer functions share the denominator. Its zeros are the closed-loop poles. (Poles of $G_d$ that $G_p$ does not share remain in the regulator response but are unaffected by the controller; in the three-tank mixer they are shared.)
 
 $$1+G_cG_vG_pG_m=0.\tag{75}$$
 

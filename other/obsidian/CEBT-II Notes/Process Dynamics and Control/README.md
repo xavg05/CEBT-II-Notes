@@ -2,7 +2,7 @@
 
 Read the 21 topics in order. They run from control objectives and process dynamics through feedback control, frequency response and tuning to advanced control and plant control strategy, with physical explanations and derivations. Keep the shared `figs/` folder with the topic folders.
 
-Topics 01–08 (PDC-01–22): author verification and independent cross-review are complete. Topics 09–21 (PDC-23–53): author verification is complete; independent cross-review is pending. Equation labels continue through PDC-01–53. Short notes remain separate; complete-section versions await your requested grouping.
+Author verification and independent cross-review are complete for all 21 topics (PDC-01–53). Equation labels continue through PDC-01–53. Short notes remain separate; complete-section versions await your requested grouping.
 
 ## Topics
 

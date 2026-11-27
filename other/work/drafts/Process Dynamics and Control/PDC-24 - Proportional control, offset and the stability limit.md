@@ -55,11 +55,13 @@ The period of the sustained oscillation is $P_u=2\pi/\omega_u=18.1\ \mathrm{min}
 
 The amplitude ratio per cycle is $e^{2\pi\,\mathrm{Re}(p)/\mathrm{Im}(p)}$ for the complex pair. The real root decays in a few minutes and is quickly invisible; the complex pair dominates.
 
-![At K_c = 250 % open/% the linear model oscillates with growing amplitude while the valve saturates](../figs/PDC-24-unstable-proportional.png)
+![At K_c = 250 % open/% the unconstrained linear model oscillates with growing amplitude; the valve signal runs far beyond the 0–100 % axis](../figs/PDC-24-unstable-proportional.png)
 
 **Step 5: steady offset from the final-value theorem.** For a step in a stable loop, put $s=0$ in each transfer function. At $s=0$, $(5s+1)^3=1$, so
 
 $$x_{3s}'=0.98x_{Bs}'+0.038K_c(x_{3sp}'-x_{3s}').$$
+
+Here a primed variable with subscript $s$ is the deviation at the new steady state.
 
 For regulator action ($x_{3sp}'=0$),
 
@@ -81,7 +83,7 @@ For the 1 % step in $x_B$, equation (79) gives settled outlets of 4.98 %, 4.71 %
 
 **Distinguish speed from settling.** Higher gain makes the controlled variable turn back sooner and shortens the oscillation period, but it lengthens the time for oscillations to die away as the gain approaches $K_u$. A faster initial correction and a faster settled response are different properties.
 
-**Limitations.** Equations (77)–(80) come from the linearised model. They ignore valve saturation at 0 and 100 % open and the physical lower bound of zero mass fraction. Beyond $K_u$ the linear model predicts unbounded growth; the real plant instead saturates the valve and cycles between its limits, as the figure shows. Instrument lags omitted here ($G_m=G_v=1$) add phase lag and lower the real ultimate gain.
+**Limitations.** Equations (77)–(80) come from the linearised model. They ignore valve saturation at 0 and 100 % open and the physical lower bound of zero mass fraction. Beyond $K_u$ the linear model predicts unbounded growth, as the figure shows: by 400–500 min the computed outlet fraction swings between about −20 % and +31 %, becoming negative, and the computed valve signal runs to several thousand percent, far outside the plotted 0–100 % axis. A real valve saturates, so the plant would instead settle into a bounded cycle between the valve limits; with the valve clipped to 0–100 % open, the same model keeps the outlet between about 3.93 % and 4.28 %. Instrument lags omitted here ($G_m=G_v=1$) add phase lag and lower the real ultimate gain.
 
 ## Link to other topics
 

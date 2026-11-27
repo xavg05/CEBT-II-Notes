@@ -4,7 +4,7 @@
 
 Add memory to remove offset and prediction to add damping; handle derivative kick, windup, gain units and controller action sign.
 
-Author verification is complete; independent cross-review is pending. These short notes remain separate pending a requested merge group.
+Author verification and independent cross-review are complete. These short notes remain separate pending a requested merge group.
 
 - [PDC-25: Proportional-integral control and zero offset](<PDC-25 - Proportional-integral control and zero offset.md>)
 - [PDC-26: PID control, derivative kick and reset windup](<PDC-26 - PID control, derivative kick and reset windup.md>)

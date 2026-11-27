@@ -7,7 +7,7 @@
 
 Assumed: linearisation about an operating point, process gain and PID control.
 
-A linearised model is valid near one operating point. If the process gain changes strongly with operating point, a controller tuned at one condition may be sluggish or unstable at another. Neutralisation is the classic case. Mixing a strong acid with a strong base gives a titration curve whose slope at neutrality is about $`10^5`$ times its slope far from neutrality. Gain scheduling makes the controller settings functions of a measured variable. Alternatively, a second, deliberate nonlinearity can cancel the first.
+A linearised model is valid near one operating point. If the process gain changes strongly with operating point, a controller tuned at one condition may be sluggish or unstable at another. Neutralisation is the classic case. Mixing a strong acid with a strong base gives a titration curve whose slope at neutrality is about $`2\times10^5`$ times its slope at $`r=0.05`$. Gain scheduling makes the controller settings functions of a measured variable. Alternatively, a second, deliberate nonlinearity can cancel the first.
 
 ## Intuition
 
@@ -43,9 +43,9 @@ Electroneutrality, $`[\mathrm{H^+}]+[\text{cation}]=[\mathrm{OH^-}]+[\text{anion
 |---|---|---|---|---|---|---|---|
 | pH | 1.32 | 2.04 | 3.04 | 7.00 | 10.96 | 11.95 | 12.92 |
 
-The local gain $`d\mathrm{pH}/dr`$ is about 9 at $`r=0.05`$, about 430 at $`r=0.099`$ or 0.101, and about $`1.9\times10^6`$ at $`r=0.1`$. A 1 % change in the base flow near neutrality moves the pH by several units, while the same change at $`r=0.05`$ moves it by less than 0.01.
+The local gain $`d\mathrm{pH}/dr`$ is about 9 at $`r=0.05`$, about 430 at $`r=0.099`$ or 0.101, and about $`2.0\times10^6`$ at $`r=0.1`$. A 1 % change in the base flow near neutrality moves the pH by several units, while the same change at $`r=0.05`$ moves it by less than 0.01.
 
-**Step 3: gain scheduling.** Express the tuning constants as functions of a measured variable that tracks the process gain, here the pH itself:
+**Step 3: scheduled tuning.** Express the tuning constants as functions of a measured variable that tracks the process gain, here the pH itself:
 
 
 **Equation (128)**

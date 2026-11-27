@@ -7,7 +7,7 @@
 
 Assumed: the Bode stability criterion, complex numbers and poles of a transfer function.
 
-The Bode criterion fails for two kinds of loop: those whose open loop is already unstable, and those whose amplitude ratio or phase does not fall steadily beyond the first $`-180°`$ crossing. The Nyquist criterion has no such restrictions. It counts how many times the open-loop frequency response, drawn as a curve in the complex plane, encircles the critical point, and adds the number of unstable open-loop poles. The result is the number of unstable closed-loop poles. Only the idea, not its proof, is needed here.
+The Bode criterion fails for two kinds of loop: those whose open loop is already unstable, and those whose amplitude ratio or phase does not fall steadily beyond the first $`-180°`$ crossing. The Nyquist criterion has no such restrictions. It counts how many times the open-loop frequency response, drawn as a curve in the complex plane, encircles the critical point, and adds the number of unstable open-loop poles. The result is the number of unstable closed-loop poles. The argument principle behind it is outlined, not proved.
 
 ## Intuition
 
@@ -18,7 +18,7 @@ The closed-loop poles are the values of $`s`$ where $`1+KG(s)=0`$, that is, wher
 **Step 1: set up the test.** For a loop with open-loop transfer function $`KG(s)`$, where $`K`$ is the controller gain:
 
 1. Count $`P`$, the number of poles of $`G(s)`$ in the right half-plane.
-2. Let $`s=i\omega`$ run from $`\omega=-\infty`$ to $`+\infty`$. Plot $`G(i\omega)`$ in the complex plane. For a proper process $`G(\pm i\infty)=0`$, so the curve $`C`$ is closed. Values for negative $`\omega`$ are the complex conjugates of those for positive $`\omega`$, so the lower half is the mirror image of the upper.
+2. Let $`s=i\omega`$ run from $`\omega=-\infty`$ to $`+\infty`$. Plot $`G(i\omega)`$ in the complex plane. For a strictly proper process $`G(\pm i\infty)=0`$, so the curve $`C`$ is closed. (If $`G`$ has a pole on the imaginary axis, such as an integrator, the path must detour round it; that refinement is not needed here.) Values for negative $`\omega`$ are the complex conjugates of those for positive $`\omega`$, so the lower half is the mirror image of the upper.
 3. Count $`N`$, the net number of clockwise encirclements of the point $`-1/K`$ by $`C`$.
 
 **Step 2: the criterion.**
@@ -39,7 +39,7 @@ where $`Z`$ is the number of closed-loop poles in the right half-plane. The clos
 
 **Relation to the Bode test.** For a stable open loop ($`P=0`$) with steadily falling amplitude and phase, the curve spirals into the origin, crossing the negative real axis first at $`\omega_c`$ where the phase is $`-180°`$. The point $`-1/K`$ is encircled exactly when $`|G(i\omega_c)|>1/K`$, which is the Bode criterion. The Nyquist test simply removes the assumptions that made this shortcut valid.
 
-**When the shortcut fails.** If the open loop is unstable ($`P>0`$), stability requires the curve to encircle $`-1/K`$ anticlockwise $`P`$ times, which a Bode plot cannot show. If the phase crosses $`-180°`$ more than once, increasing the gain can make a loop first unstable and then stable again (a conditionally stable loop); only the encirclement count resolves this. Dead time causes no difficulty, because the criterion uses $`G(i\omega)`$ only along the imaginary axis and never needs the poles of $`e^{-t_ds}`$.
+**When the shortcut fails.** If the open loop is unstable ($`P>0`$), stability requires the curve to encircle $`-1/K`$ anticlockwise $`P`$ times, which a Bode plot cannot show. If the phase crosses $`-180°`$ more than once, increasing the gain can make a loop first unstable and then stable again (a conditionally stable loop); only the encirclement count resolves this. Dead time causes no difficulty: with a delay the characteristic equation is not a polynomial and has infinitely many roots, but the criterion needs only $`G(i\omega)`$ along the imaginary axis, where the delay contributes unit modulus and phase $`-\omega t_d`$.
 
 **Practical scope.** Ordinary self-regulating lag-and-delay process loops satisfy the Bode conditions, which is why the simpler test is used for design. The Nyquist criterion is needed for exothermic reactors that are open-loop unstable, for loops with resonances, and as the rigorous basis for gain and phase margins.
 

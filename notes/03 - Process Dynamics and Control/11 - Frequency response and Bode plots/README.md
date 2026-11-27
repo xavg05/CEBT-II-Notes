@@ -4,7 +4,7 @@
 
 Evaluate transfer functions at s = iω to obtain amplitude ratio and phase, and read standard elements from Bode plots.
 
-Author verification is complete; independent cross-review is pending. These short notes remain separate pending a requested merge group.
+Author verification and independent cross-review are complete. These short notes remain separate pending a requested merge group.
 
 - [PDC-28: The frequency response theorem](<PDC-28 - The frequency response theorem.md>)
 - [PDC-29: Bode plots of standard elements](<PDC-29 - Bode plots of standard elements.md>)

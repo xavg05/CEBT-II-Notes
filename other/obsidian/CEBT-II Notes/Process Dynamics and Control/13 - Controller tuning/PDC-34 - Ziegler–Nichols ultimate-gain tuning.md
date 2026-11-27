@@ -42,7 +42,7 @@ Solving $\phi=-\pi$ numerically gives $\omega_c=0.431\ \mathrm{rad/min}$, so $P_
 
 ![Three-tank regulator response to a 1 % step in x_B with Ziegler–Nichols PI settings](../figs/PDC-34-ZN-three-tank.png)
 
-The closed-loop roots with these settings are $-0.493$, $-0.061$ and $-0.023\pm0.253i\ \mathrm{min^{-1}}$. The dominant pair has period 24.8 min and shrinks to 0.56 of its amplitude each cycle. In a linear simulation the first two peaks above 4 % are 0.291 and 0.121 percentage points, a ratio of 0.42, because the other modes contribute to the first peak. Both measures show a response that decays, but less quickly than quarter decay.
+The closed-loop roots with these settings are $-0.493$, $-0.061$ and $-0.023\pm0.253i\ \mathrm{min^{-1}}$. The dominant pair has period 24.8 min and shrinks to 0.56 of its amplitude each cycle. In a linear simulation the first two peaks above 4 % are 0.291 and 0.121 percentage points, a ratio of 0.42, because the other modes contribute to the first peak. Both measures show a response that decays, but less quickly than quarter decay. The loop's gain margin of 1.5 looks adequate, but its phase margin is only 14°, which is why the oscillation lingers.
 
 ## Motivation and explanation
 

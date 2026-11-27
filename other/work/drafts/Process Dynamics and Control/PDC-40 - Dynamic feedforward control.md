@@ -38,7 +38,7 @@ $$G_{FF}=K_{FF}e^{-t_{FF}s}\frac{\tau_{ld}s+1}{\tau_{lag}s+1},\qquad K_{FF}=-\fr
 
 $$G_{FF}=-\frac12e^{-3s}\frac{20s+1}{10s+1}.$$
 
-The disturbance arrives 3 time units later than a valve move would, so the compensator waits 3 units. The process lag (20) is slower than the disturbance lag (10), so the compensator leads: its initial output is $-\tfrac12\times\tfrac{20}{10}=-1$ per unit disturbance, twice its final value of $-\tfrac12$, to push the slow process harder at first.
+The disturbance arrives 3 time units later than a valve move would, so the compensator waits 3 units. The process lag (20) is slower than the disturbance lag (10), so the compensator leads: its output just after the 3-unit delay is $-\tfrac12\times\tfrac{20}{10}=-1$ per unit disturbance, twice its final value of $-\tfrac12$, to push the slow process harder at first.
 
 ![Feedforward compensator combined with a feedback loop](../figs/PDC-40-feedforward-feedback.png)
 

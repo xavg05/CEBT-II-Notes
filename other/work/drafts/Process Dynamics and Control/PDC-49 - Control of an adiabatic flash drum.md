@@ -34,13 +34,13 @@ $$\frac{d}{dt}\left(\tilde U_L\tilde\rho_LV_L+\tilde U_G\tilde\rho_GV_G\right)=F
 
 ![Liquid rate and pressure: (a) pressure on vapour valve, (b) pressure on feed valve with level on vapour](../figs/PDC-49-liquid-and-pressure.png)
 
-**Liquid rate and pressure.** In (a) the vapour valve controls pressure and the feed valve holds level. To lower $p$, open $G$; the level then drops, the level controller raises $F$, and the extra flashing feed raises $p$ again. The scheme works, with some interaction. In (b) the feed valve controls pressure and the vapour valve holds level. To lower $p$, reduce $F$; but the level then falls, the level controller closes $G$, and pressure rises. The loops oppose each other. The scheme might work with a different strategy, but needs detailed analysis. Choose (a).
+**Liquid rate and pressure.** In (a) the vapour valve controls pressure and the feed valve holds level. To lower $p$, open $G$; the lower pressure flashes some liquid, so the level drops, the level controller raises $F$, and the extra flashing feed raises $p$ again. The scheme works, with some interaction. In (b) the feed valve controls pressure and the vapour valve holds level. To lower $p$, reduce $F$; but the level then falls, the level controller closes $G$, and pressure rises. The loops oppose each other. The scheme might work with a different strategy, but needs detailed analysis. Choose (a).
 
 ## Motivation and explanation
 
 **The common principle.** In every recommended scheme the pressure controller moves a stream that directly adds or removes vapour: the overhead valve, or the feed that flashes into vapour. The rejected schemes use the liquid stream, which acts on pressure only via level and a small amount of vaporisation or condensation. This is the close-adjustment heuristic in physical terms.
 
-**Interaction is not always fatal.** The liquid-rate scheme (a) has interaction through the level loop but remains workable because each controller's own valve still has the dominant effect on its variable. Interaction is harmful when it reverses or dominates the direct effect, as in the liquid-rate scheme (b).
+**Interaction is not always fatal.** The liquid-rate scheme (a) has interaction through the level loop but remains workable because each controller's own valve still has the dominant effect on its variable. Interaction is harmful when it can reverse or dominate the direct effect, as it may in the liquid-rate scheme (b), whose outcome depends on how the two loops' actions combine and so needs detailed analysis.
 
 **What remains to check.** Each recommended scheme should still be tested against all likely disturbances (feed composition, feed temperature, downstream pressure) and setpoint changes. The best choice can depend on which disturbance matters most.
 

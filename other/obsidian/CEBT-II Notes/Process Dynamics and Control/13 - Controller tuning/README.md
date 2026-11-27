@@ -4,7 +4,7 @@
 
 Define a good response, then obtain first-estimate PID settings from ultimate-gain or reaction-curve tests and check their margins.
 
-Author verification is complete; independent cross-review is pending. These short notes remain separate pending a requested merge group.
+Author verification and independent cross-review are complete. These short notes remain separate pending a requested merge group.
 
 - [PDC-33: Dynamic performance criteria](<PDC-33 - Dynamic performance criteria.md>)
 - [PDC-34: Ziegler–Nichols ultimate-gain tuning](<PDC-34 - Ziegler–Nichols ultimate-gain tuning.md>)

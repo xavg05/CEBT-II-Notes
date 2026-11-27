@@ -4,7 +4,7 @@
 
 Locate the stability limit from the open-loop response, quantify distance from it with margins, and know when the Nyquist test is needed.
 
-Author verification is complete; independent cross-review is pending. These short notes remain separate pending a requested merge group.
+Author verification and independent cross-review are complete. These short notes remain separate pending a requested merge group.
 
 - [PDC-30: The Bode stability criterion and ultimate gain](<PDC-30 - The Bode stability criterion and ultimate gain.md>)
 - [PDC-31: Gain margin and phase margin](<PDC-31 - Gain margin and phase margin.md>)

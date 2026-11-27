@@ -24,15 +24,15 @@ The controller only knows what the sensor tells it and can only act through what
 
 $$q=C_dA_o\sqrt{\frac{2\Delta P}{\rho\,(1-\beta^4)}},\tag{105}$$
 
-where $A_o$ is the restriction area, $\beta$ the ratio of restriction to pipe diameter and $C_d$ a discharge coefficient for losses. The measured pressure difference grows as $q^2$, so the transmitter or controller must take a square root. At low flow the pressure difference is tiny and the reading imprecise. Turbulence makes the signal noisy, so flow measurements are usually filtered. Turbine, ultrasonic (transit-time) and electromagnetic meters are alternatives.
+where $\Delta P$ is the measured pressure difference across the restriction, $\rho$ the fluid density, $A_o$ the restriction area, $\beta$ the ratio of restriction to pipe diameter and $C_d$ a discharge coefficient for losses. The measured pressure difference grows as $q^2$, so the transmitter or controller must take a square root. At low flow the pressure difference is tiny and the reading imprecise. Turbulence makes the signal noisy, so flow measurements are usually filtered. Turbine meters (more accurate, so used for fiscal metering), ultrasonic transit-time meters and electromagnetic meters are alternatives.
 
 **Step 4: measure temperature through a thermowell.** A thermocouple (two dissimilar metals whose junction voltage depends on the temperature difference from a reference junction) or a resistance thermometer is placed in a metal pocket welded into the pipe. Treating the probe and pocket as a single lumped mass $m$ with heat capacity $c_p$, heated through area $A$ with coefficient $h$,
 
 $$mc_p\frac{dT_m}{dt}=hA(T-T_m)\ \Rightarrow\ \frac{\bar T_m}{\bar T}=\frac{1}{\tau_ms+1},\qquad\tau_m=\frac{mc_p}{hA}.\tag{106}$$
 
-*Reason:* this is the same first-order lag derived for a bare thermocouple. The well adds mass and a poorly conducting gap, raising $\tau_m$ to the order of tens of seconds, which can be significant in the loop.
+*Reason:* this is the same first-order lag derived for a bare thermocouple. The well adds mass and a poorly conducting gap, raising $\tau_m$ to tens of seconds or more, which can be significant in the loop.
 
-**Step 5: measure pressure and level.** Pressure transducers place a diaphragm against the process, which isolates the instrument and transmits the force. The diaphragm deflection is converted to a signal by a resistance element, a piezoelectric crystal (for high pressures), a pneumatic flapper-nozzle relay or a strain gauge. Most read gauge pressure. Level is measured by the hydrostatic pressure difference $\rho gh$ across the liquid, by a float or displacer, by the capacitance between a probe and the vessel wall, or by radar or radiation absorption.
+**Step 5: measure pressure and level.** Pressure transducers place a diaphragm against the process, which isolates the instrument and transmits the force. The diaphragm deflection is converted to a signal by a resistance element, a piezoelectric crystal (for high pressures), a pneumatic flapper-nozzle relay or a strain gauge. Most read gauge pressure. Level is measured by the hydrostatic pressure difference $\rho gh$ across the liquid, by a float or displacer, by the capacitance between a probe and the vessel wall (which can also locate an interface between two liquids), or by radar or radiation absorption, which are not always suitable for automatic control.
 
 ## Motivation and explanation
 

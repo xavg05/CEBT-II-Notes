@@ -20,7 +20,7 @@ SUBJECTS = [
     ('Equilibrium Thermodynamics', '12 topics, 43 small notes.'),
     ('Advanced Biotechnology', '17 topics, 57 small notes.'),
     ('Reaction Engineering II', '11 topics, RE-01–27; supplied sections 1–6. Sections 7 and 8 await sources.'),
-    ('Process Dynamics and Control', '21 topics, PDC-01–53; chapters 1–5. PDC-01–22 reviewed; PDC-23–53 author-verified, cross-review pending.'),
+    ('Process Dynamics and Control', '21 topics, PDC-01–53 reviewed; chapters 1–5.'),
     ('Separations II', '4 topics, SEP-01–43 reviewed; four supplied handouts.'),
 ]
 NAMES = [name for name, _ in SUBJECTS]

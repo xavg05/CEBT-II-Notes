@@ -35,13 +35,13 @@ A rising error that is still small will soon be large. A controller looking only
 ```
 
 
-Derivative action only increases the $`s^2`$ coefficient, which in a second-order analogue is the damping term.
+Derivative action changes only the $`s^2`$ coefficient. The roots show its effect: moderate $`\tau_D`$ moves the dominant complex pair further into the left half-plane, which is the polynomial counterpart of the phase lead discussed below.
 
 ![PID regulator response with K_c = 50 % open/% and tau_I = 7.5 min for several derivative times](../figs/PDC-26-PID-regulator.png)
 
-With $`K_c=50`$ % open/% and $`\tau_I=7.5\ \mathrm{min}`$, the slowest closed-loop decay rate, $`\max\mathrm{Re}(p)`$, is $`-0.026`$, $`-0.064`$, $`-0.042`$ and $`-0.026\ \mathrm{min^{-1}}`$ for $`\tau_D=0`$, 5, 10 and 20 min. Peak outlet fraction after the 1 % disturbance falls from 4.37 % to 4.28 %, 4.22 % and 4.18 %, and the valve no longer swings down to 9 % open. Moderate derivative action therefore gives the fastest settling. Very large $`\tau_D`$ keeps reducing the peak but makes the response sluggish, because the controller now resists every change in the output, including the recovery.
+With $`K_c=50`$ % open/% and $`\tau_I=7.5\ \mathrm{min}`$, the dominant pole real part, $`\max\mathrm{Re}(p)`$, is $`-0.026`$, $`-0.064`$, $`-0.042`$ and $`-0.026\ \mathrm{min^{-1}}`$ for $`\tau_D=0`$, 5, 10 and 20 min. Peak outlet fraction after the 1 % disturbance falls from 4.37 % to 4.28 %, 4.22 % and 4.18 %, and the valve no longer swings down to 9 % open. Moderate derivative action therefore gives the fastest settling. Very large $`\tau_D`$ keeps reducing the peak but makes the response sluggish, because the controller now resists every change in the output, including the recovery.
 
-**Step 3: derivative kick and its cure.** A setpoint step makes $`\epsilon`$ jump, and the derivative of a step is an impulse. An ideal controller would send an infinite spike to the valve; a sampled controller sends the largest output it can for one sample. Neither is useful, and the spike can damage equipment. Because $`d\epsilon/dt=dy_{sp}/dt-dy_m/dt`$, and setpoints change in steps while measurements change smoothly, the cure is to differentiate only the measurement:
+**Step 3: derivative kick and its cure.** A setpoint step makes $`\epsilon`$ jump, and the derivative of a step is an impulse. An ideal controller would send an infinite spike to the valve; a sampled controller sends a spike of $`K_c\tau_D\Delta y_{sp}/\Delta t`$ for one sample of length $`\Delta t`$, which usually drives the output to its limit. Neither is useful, and the spike can damage equipment. Because $`d\epsilon/dt=dy_{sp}/dt-dy_m/dt`$, and setpoints change in steps while measurements change smoothly, the cure is to differentiate only the measurement:
 
 
 **Equation (85)**
@@ -55,7 +55,7 @@ With $`K_c=50`$ % open/% and $`\tau_I=7.5\ \mathrm{min}`$, the slowest closed-lo
 
 ![PID with derivative action on the measured variable](../figs/PDC-26-derivative-on-measurement.png)
 
-**Step 4: transfer functions with derivative on measurement.** From the block diagram, $`\bar v=K_c(1+1/(\tau_Is))(\bar y_{sp}-G_m\bar y)-K_c\tau_DsG_m\bar y`$ and $`\bar y=G_p\bar v+G_d\bar x_d`$. Collect the $`\bar y`$ terms:
+**Step 4: transfer functions with derivative on measurement.** From the block diagram, with $`G_v=1`$, $`\bar v=K_c(1+1/(\tau_Is))(\bar y_{sp}-G_m\bar y)-K_c\tau_DsG_m\bar y`$ and $`\bar y=G_p\bar v+G_d\bar x_d`$. Collect the $`\bar y`$ terms:
 
 
 **Equation (86)**
@@ -66,6 +66,10 @@ With $`K_c=50`$ % open/% and $`\tau_I=7.5\ \mathrm{min}`$, the slowest closed-lo
 
 
 *Reason:* the measurement still passes through all three terms, so the loop product, and hence the characteristic equation, is the same as for derivative-on-error PID. Only the servo numerator loses its $`\tau_Ds`$ term, so the setpoint step no longer passes through a differentiator.
+
+![Servo response for a 0.5 % setpoint step with PID derivative action on the measurement, for several derivative times](../figs/PDC-26-derivative-on-measurement-servo.png)
+
+For a 0.5 % setpoint step with $`K_c=50`$ % open/% and $`\tau_I=7.5\ \mathrm{min}`$, the computed peak outlet fraction is 4.79 % without derivative action and 4.66 %, 4.65 % and 4.68 % for $`\tau_D=5`$, 10 and 20 min. Derivative action on the measurement reduces the overshoot without any kick, but the largest $`\tau_D`$ delays the peak from about 19 min to about 40 min after the step.
 
 **Step 5: reset windup.** If a large error persists, for example after a big setpoint change or a disturbance the valve cannot fully cancel, the valve saturates at fully open or shut. The process stops responding to further controller output, but the integral term keeps accumulating error. When the error finally reverses, the controller must first integrate away the excess before the valve leaves its limit, so the loop stays effectively uncontrolled and overshoots badly. Commercial controllers include anti-windup measures: stop integrating while the output is saturated (conditional integration), clamp the integral term, or feed back the difference between the computed and the actual valve signal to bleed the integral down (back-calculation).
 

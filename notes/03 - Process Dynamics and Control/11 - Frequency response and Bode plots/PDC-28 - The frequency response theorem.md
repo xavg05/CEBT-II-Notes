@@ -67,7 +67,7 @@ y(t)\to G(i\omega)e^{i\omega t}+\frac{ic_0}{\omega}.
 ```
 
 
-For the pure integrator $`G=1/s`$ driven by $`\sin\omega t`$, the imaginary part of equation (91) is $`-\cos(\omega t)/\omega+1/\omega=(1-\cos\omega t)/\omega`$. The oscillation is the one predicted by $`G(i\omega)`$, but it rides on a constant $`1/\omega`$, because the integrator retains the area of the first half-cycle and has no means of losing it.
+For the pure integrator $`G=1/s`$ driven by $`\sin\omega t`$, the imaginary part of equation (91) is $`-\cos(\omega t)/\omega+1/\omega=(1-\cos\omega t)/\omega`$. The oscillation is the one predicted by $`G(i\omega)`$, but it rides on a constant $`1/\omega`$, because the sine starts at zero phase, its first half-cycle adds net area that the integrator, having no restoring term, never loses. The mean $`1/\omega`$ depends on that starting phase: a cosine input would give none.
 
 **Step 5: worked frequency response.** For $`G(s)=10e^{-2s}/((10s+1)(5s+1))`$ (time in minutes) at $`\omega=0.2\ \mathrm{rad/min}`$:
 

@@ -41,11 +41,13 @@ $$A_c=\frac{A_O}{|1+A_Oe^{i\phi_O}|}=\frac{A_O}{\sqrt{1+2A_O\cos\phi_O+A_O^2}},\
 
 $$\phi_c=\tan^{-1}\!\left(\frac{\sin\phi_O}{A_O+\cos\phi_O}\right).\tag{113}$$
 
+The inverse tangent must be taken in the quadrant of the point $(A_O+\cos\phi_O,\ \sin\phi_O)$, that is $\phi_c=\operatorname{atan2}(\sin\phi_O,\ A_O+\cos\phi_O)$. When $A_O<-\cos\phi_O$ (small gain near $-180°$) the closed-loop phase lies below $-90°$, which the principal value would miss. In this example $A_O+\cos\phi_O>0$, so the principal value is correct.
+
 The Nichols chart plots contours of $A_c$ and $\phi_c$ against axes of $A_O$ (logarithmic) and $\phi_O$, so both can be read at once.
 
 ![Nichols chart: open-loop gain A_O against open-loop phase with contours of closed-loop gain A_c and phase phi_c](../figs/PDC-39-nichols-chart.png)
 
-**Step 5: evaluate at one frequency.** At $\omega=0.5\ \mathrm{rad/s}$: $\phi_O=-0.2\omega-\tan^{-1}\omega=-0.5636\ \mathrm{rad}=-32.3°$ and $A_O=4.25/\sqrt{\omega^2+1}=3.80$. The chart, or equation (113), gives $\phi_c=-6.6°$ and $A_c=0.813$. Adding the primary factors,
+**Step 5: evaluate at one frequency.** At $\omega=0.5\ \mathrm{rad/s}$: $\phi_O=-0.2\omega-\tan^{-1}\omega=-0.5636\ \mathrm{rad}=-32.3°$ and $A_O=4.25/\sqrt{\omega^2+1}=3.80$. The chart, or equation (113), gives $\phi_c=-6.6°$ and $A_c=0.813$. Adding the primary factors gives the primary open-loop phase $\phi_I$ and amplitude ratio $\mathrm{AR}_I$ of $G_{OLI}$:
 
 $$\phi_I=\phi_c-2\omega-\tan^{-1}(10\omega)=-143°,\qquad\frac{\mathrm{AR}_I}{K_{cI}}=\frac{A_c}{\sqrt{100\omega^2+1}}=0.159.$$
 
@@ -68,7 +70,7 @@ Ziegler–Nichols PID settings for the primary controller are $K_c=K_u/1.7=5.5$,
 
 **What the inner loop does to the outer loop.** At the primary critical frequency of 0.763 rad/s, the open inner path $e^{-0.2s}/(s+1)$ alone would add 46° of lag. Closed under proportional control, the inner loop contributes only 10°, with gain 0.82. The 36° saved lets the outer loop reach a higher frequency before its phase reaches −180°. Without cascade, a single controller on the whole path $e^{-2.2s}/((s+1)(10s+1))$ would have ultimate period 11.2 s; with cascade it is 8.2 s. The outer loop can therefore act faster, in addition to the inner loop rejecting secondary disturbances directly.
 
-**Reading the chart.** Near the origin of phase and at large $A_O$, the contours show $A_c\to1$ and $\phi_c\to0$: high inner-loop gain makes the inner loop transparent. Near $A_O=1$ and $\phi_O=-180°$ the contours crowd together and $A_c$ becomes large, which is the closed-loop resonance of a loop close to instability. The inner loop here operates where $A_O\approx3$–4 and $\phi_O\approx-30°$ to $-50°$, comfortably away from that region. The closed-loop gain is 0.81 rather than 1 because proportional control leaves a steady inner offset, $4.25/(1+4.25)=0.81$.
+**Reading the chart.** Near the origin of phase and at large $A_O$, the contours show $A_c\to1$ and $\phi_c\to0$: high inner-loop gain makes the inner loop transparent. Near $A_O=1$ and $\phi_O=-180°$ the contours crowd together and $A_c$ becomes large, which is the closed-loop resonance of a loop close to instability. The inner loop here operates where $A_O\approx3$–4 and $\phi_O\approx-30°$ to $-50°$, comfortably away from that region. The closed-loop gain stays close to its steady value $4.25/(1+4.25)=0.81$, below 1 because proportional control leaves a steady inner offset.
 
 **Precision.** Readings from a printed chart carry a few percent uncertainty; computing equation (113) directly is more precise. The chart is valuable because it shows the whole map at once, including how close the inner loop is to the resonant region.
 

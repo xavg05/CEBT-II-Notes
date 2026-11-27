@@ -27,7 +27,7 @@ $$\frac{1}{q}\frac{dq}{dv}=\ln R\quad\Rightarrow\quad f=R^{\,v-1},\tag{107}$$
 
 where the rangeability $R$, typically 20–50, is the ratio of maximum to minimum controllable flow.
 
-*Reason:* integrating $d\ln q=\ln R\,dv$ from $v$ to 1 gives $\ln(q/q_{\max})=(v-1)\ln R$. With $R=50$, the valve passes 14 % of full flow at half open and 46 % at 80 % open. A quick-opening valve gives most of its flow in the first part of its travel.
+*Reason:* integrating $d\ln q=\ln R\,dv$ from $v$ to 1 gives $\ln(q/q_{\max})=(v-1)\ln R$. Equivalently $q\propto R^{v}$, so the base of the exponential law is the rangeability; at $v=0$ the law gives $f=1/R$, the minimum controllable flow, and a real valve departs from it as it shuts. With $R=50$, the valve passes 14 % of full flow at half open and 46 % at 80 % open. A quick-opening valve gives most of its flow in the first part of its travel.
 
 **Step 3: installed characteristic.** In service, the valve shares the pump's pressure difference with pipes, exchangers and fittings whose loss grows roughly as $q^2$. As the valve opens, the pressure across it falls. A linear valve then behaves more like a quick-opening one: high gain at low opening, low gain near full opening. An equal-percentage valve, whose gain grows with opening, partly offsets this and gives a nearly linear installed curve.
 

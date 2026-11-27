@@ -4,7 +4,7 @@
 
 Cancel measured disturbances before they act, dynamically or statically, combine with feedback, and hold flow ratios.
 
-Author verification is complete; independent cross-review is pending. These short notes remain separate pending a requested merge group.
+Author verification and independent cross-review are complete. These short notes remain separate pending a requested merge group.
 
 - [PDC-40: Dynamic feedforward control](<PDC-40 - Dynamic feedforward control.md>)
 - [PDC-41: Static feedforward combined with feedback](<PDC-41 - Static feedforward combined with feedback.md>)

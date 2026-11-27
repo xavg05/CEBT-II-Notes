@@ -69,4 +69,5 @@
 
 | Numbered subject folders: scripts and docs | claude | reviewed | 27 Nov; subject_paths.py/.mjs; all publishers byte-identical on rerun; SEP publisher guarded (drafts would relabel from 140); all checkers pass |
 
-| PDC-U9–U21 (PDC-23–53, chapters 3–5 + Nichols chart) | claude | written | 27 Nov; author checks and both editions pass; labels 72–140; independent cross-review pending; progress/PDC-chapters3-5.md |
+| PDC-U9–U21 (PDC-23–53, chapters 3–5 + Nichols chart) | claude | reviewed | 27 Nov; author checks, independent cross-review and all fixes done; both editions pass; labels 72–140; progress/PDC-chapters3-5.md |
+| PDC-U9–U21 independent cross-review | claude reviewers (3 independent subagents) | reviewed | 27 Nov; U9–U12, U13–U15, U16–U21; own derivations and Python; reviews/PDC-U*-cross-review.md |

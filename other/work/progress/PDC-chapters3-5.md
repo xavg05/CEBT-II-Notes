@@ -1,6 +1,6 @@
 # Process Dynamics and Control: chapters 3–5 production record
 
-27 November 2026. Author: Claude. PDC-U9–U21 written and author-verified as **PDC-23–53** in topic folders 09–21, with equation labels 72–140 continuing the reviewed PDC-01–22 numbering. **Independent cross-review (AGENTS.md) has not yet been done.** Short notes remain separate; no complete-section merge was requested. Detailed page-by-page visual reading: [PDC-chapters3-5-source-reading.md](PDC-chapters3-5-source-reading.md).
+27 November 2026. Author: Claude. PDC-U9–U21 written and author-verified as **PDC-23–53** in topic folders 09–21, with equation labels 72–140 continuing the reviewed PDC-01–22 numbering. **Independently cross-reviewed** by three reviewers working from their own derivations and Python (see below); every finding was fixed. Short notes remain separate; no complete-section merge was requested. Detailed page-by-page visual reading: [PDC-chapters3-5-source-reading.md](PDC-chapters3-5-source-reading.md).
 
 ## Sources and coverage
 
@@ -72,4 +72,20 @@ Not retrieved: three guessed LibreTexts URLs (control valves, P&ID notation, deg
 - Equation labels 1–140 continuous across PDC-01–53; no dangling references.
 - Publication: `publish_pdc.py` (extended to 21 topics with per-topic review status) wrote both editions: 75 Markdown files each, 620 links resolving, 65 figures decoded, relocation test passed. Previously reviewed PDC-01–21 unchanged; PDC-22 and topic 08 README gained only Next links.
 - Repository checks: `check_inline_math.py` (803 files), `check_all_subject_math.mjs` (11,575 formulas, 0 errors, native/GitHub parity), `check_all_reading_notes.mjs` (325 pages, 5,919 links, 0 failures).
-- Not done: independent cross-review; browser or Obsidian runtime rendering (static KaTeX/marked checks only).
+- Not done: browser or Obsidian runtime rendering (static KaTeX/marked checks only).
+
+## Independent cross-review and fixes
+
+Three independent reviewers re-read the source pages visually, re-derived every equation and recomputed every number with their own scripts (not `verify_ch3_5.py`): [U9–U12](../reviews/PDC-U9-U12-cross-review.md), [U13–U15](../reviews/PDC-U13-U15-cross-review.md), [U16–U21](../reviews/PDC-U16-U21-cross-review.md), each with its script and JSON output. All three verdicts were PASS after fixes; every quoted number was confirmed, as was the 0.01 → 0.1 gain correction and the Cohen–Coon instability on the three tanks. Every new number introduced by the fixes was recomputed by the author before use.
+
+Fixes applied:
+- **Error (PDC-24):** the K_c = 250 figure is the unconstrained linear simulation (valve signal runs to several thousand percent), not a saturated valve. Caption and limitation rewritten; with the valve clipped to 0–100 % the outlet stays between 3.93 % and 4.28 %.
+- **PDC-35:** Cohen–Coon failure attributed to the FOPDT fit's wrong phase curve (ultimate period 14.9 vs 18.1 min, integral lag 23° vs 13°; fitted K_u 4.4 vs 3.1 in the dead-time example; GM ≈ 1.5 on the fits, 1.05/0.97 on the real processes).
+- **PDC-38:** cascade closed-loop poles stated as roots of $1+G_{cII}G_{pII}G_{mII}+G_{cI}G_{cII}G_{pII}G_{pI}G_{mI}=0$, with the reason the inner loop must also be stable; overview paragraph on the family of advanced-control enhancements added (previously uncovered source table).
+- **PDC-39:** atan2 quadrant rule for the Nichols phase; $\phi_I$, $\mathrm{AR}_I$ defined; 0.82/0.81 gains explained.
+- **PDC-26:** wrong $s^2$ "damping" analogy replaced; derivative-on-measurement servo results added with a new figure (peaks 4.79/4.66/4.65/4.68 %, peak delayed 19 → 40 min); sampled derivative-kick spike stated.
+- **PDC-33:** second-order time scale $\tau$ distinguished from the figure's period T; ISE/IAE/ITAE wording.
+- **PDC-43, 44, 49, 51, 52:** averaging/tight tuning wording; integrator definition; pH slope 2.0×10⁶ and ratio 2×10⁵ (analytic derivative); "scheduled tuning" heading; flash scheme (b) wording and liquid-rate mechanism; absorber "poor" mechanism; tube-side film assumption; bypass energy statement; $L/D$ notation.
+- Minor wording fixes in PDC-23, 25, 27–29, 31, 32, 34, 36, 37, 40, 41, 45, 47, 53; recrops of PDC-25 PI servo and PDC-26 PID regulator.
+
+After the fixes: labels 1–140 continuous; both editions republished (75 files each, 621 links, 66 figures, relocation pass); `check_inline_math.py` 803 files; `check_all_subject_math.mjs` 11,612 formulas, 0 errors; `check_all_reading_notes.mjs` 325 pages, 5,921 links, 0 failures; `verify_layout.py` 0 missing links.

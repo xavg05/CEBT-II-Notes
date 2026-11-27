@@ -50,7 +50,7 @@
    72,
    84,
    662,
-   612
+   628
   ],
   "PDC-25-PI-servo"
  ],
@@ -61,7 +61,7 @@
    72,
    84,
    652,
-   527
+   538
   ],
   "PDC-26-PID-regulator"
  ],
@@ -75,6 +75,17 @@
    394
   ],
   "PDC-26-derivative-on-measurement"
+ ],
+ [
+  "Ch3",
+  15,
+  [
+   72,
+   668,
+   622,
+   906
+  ],
+  "PDC-26-derivative-on-measurement-servo"
  ],
  [
   "Ch3",
