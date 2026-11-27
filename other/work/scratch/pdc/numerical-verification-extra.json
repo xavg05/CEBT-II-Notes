@@ -1,0 +1,12 @@
+{
+ "PM_delay_tolerance_min": 2.3163105834076503,
+ "inner_open_path_phase_deg_at_primary_wc": -46.087539591011435,
+ "inner_closed_phase_deg_at_primary_wc": -10.031886524182685,
+ "inner_closed_gain_at_primary_wc": 0.8170052111857363,
+ "exchanger_dT_dlnm_fixedU": -43.51038123218132,
+ "exchanger_dT_dlnm_U_m0.8": -8.70207625069952,
+ "exchanger_T_nominal": 120.99307918070413,
+ "exchanger_dT_dTs": 0.7768698398515702,
+ "bypass_dT_db_at_0.1": -93.29703519256327,
+ "ratio_loop_gain_note": "dR/dF_M = 1/F_W"
+}

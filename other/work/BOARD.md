@@ -48,9 +48,7 @@
 | PDC-U6 | codex | reviewed | explanation revision 2026-10-15; independent review and publication checks passed; no merge |
 | PDC-U7 | codex | reviewed | explanation revision 2026-10-15; independent review and publication checks passed; no merge |
 | PDC-U8 | codex | reviewed | explanation revision 2026-10-15; independent review and publication checks passed; no merge |
-| PDC-U9 |  | unclaimed | awaiting source; feedback controller design |
-| PDC-U10 |  | unclaimed | awaiting source; advanced control systems |
-| PDC-U11 |  | unclaimed | awaiting source; process control systems design |
+| PDC-U9–U11 (provisional) | claude | superseded | sources supplied 27 Nov; renumbered as PDC-U9–U21 below |
 | Supplied-source coverage audit (2026-10-14) | codex | reviewed | 43 PDFs accounted for; RE +15 notes; AB corrections independently closed; missing sources excluded |
 | AB supplied-source corrections (2026-10-15) | codex | reviewed | user ownership exception; 29 fixes across 45 files; independent closure PASS |
 
@@ -70,3 +68,5 @@
 | Repository finalisation 2026-10-22 | codex | reviewed | all 192 supplied-source notes reviewed; RE-U2 fixes and all-subject checks closed; bookkeeping reconciled; progress/repository-finalisation-20261022.md |
 
 | Numbered subject folders: scripts and docs | claude | reviewed | 27 Nov; subject_paths.py/.mjs; all publishers byte-identical on rerun; SEP publisher guarded (drafts would relabel from 140); all checkers pass |
+
+| PDC-U9–U21 (PDC-23–53, chapters 3–5 + Nichols chart) | claude | written | 27 Nov; author checks and both editions pass; labels 72–140; independent cross-review pending; progress/PDC-chapters3-5.md |

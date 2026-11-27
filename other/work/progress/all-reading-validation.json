@@ -1,8 +1,8 @@
 {
-  "reading_pages": 281,
-  "expressions_per_edition": 11993,
-  "links_in_both_editions": 5147,
-  "distinct_figure_paths": 484,
+  "reading_pages": 325,
+  "expressions_per_edition": 13065,
+  "links_in_both_editions": 5919,
+  "distinct_figure_paths": 594,
   "failures": [],
   "results": [
     {
@@ -952,6 +952,226 @@
     },
     {
       "file": "notes/03 - Process Dynamics and Control/08 - Linearisation around an operating point/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/09 - Feedback loops and proportional control/PDC-23 - Closed-loop block diagrams and the characteristic equation.md",
+      "expressions": 31,
+      "math_cost": 50
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/09 - Feedback loops and proportional control/PDC-24 - Proportional control, offset and the stability limit.md",
+      "expressions": 60,
+      "math_cost": 95
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/09 - Feedback loops and proportional control/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/PDC-25 - Proportional-integral control and zero offset.md",
+      "expressions": 48,
+      "math_cost": 66
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/PDC-26 - PID control, derivative kick and reset windup.md",
+      "expressions": 32,
+      "math_cost": 63
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/PDC-27 - Controller gain units, proportional band and direct or reverse action.md",
+      "expressions": 28,
+      "math_cost": 43
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/11 - Frequency response and Bode plots/PDC-28 - The frequency response theorem.md",
+      "expressions": 62,
+      "math_cost": 111
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/11 - Frequency response and Bode plots/PDC-29 - Bode plots of standard elements.md",
+      "expressions": 57,
+      "math_cost": 82
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/11 - Frequency response and Bode plots/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/PDC-30 - The Bode stability criterion and ultimate gain.md",
+      "expressions": 60,
+      "math_cost": 97
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/PDC-31 - Gain margin and phase margin.md",
+      "expressions": 39,
+      "math_cost": 86
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/PDC-32 - The Nyquist stability criterion.md",
+      "expressions": 46,
+      "math_cost": 47
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/13 - Controller tuning/PDC-33 - Dynamic performance criteria.md",
+      "expressions": 12,
+      "math_cost": 26
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/13 - Controller tuning/PDC-34 - Ziegler–Nichols ultimate-gain tuning.md",
+      "expressions": 50,
+      "math_cost": 62
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/13 - Controller tuning/PDC-35 - Cohen–Coon tuning from the process reaction curve.md",
+      "expressions": 55,
+      "math_cost": 93
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/13 - Controller tuning/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/14 - Control-loop hardware/PDC-36 - Anatomy of a control loop and process sensors.md",
+      "expressions": 15,
+      "math_cost": 26
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/14 - Control-loop hardware/PDC-37 - Control valves, controllers and instrumentation diagrams.md",
+      "expressions": 11,
+      "math_cost": 18
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/14 - Control-loop hardware/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/15 - Cascade control/PDC-38 - Cascade control - structure and closed-loop algebra.md",
+      "expressions": 31,
+      "math_cost": 120
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/15 - Cascade control/PDC-39 - Tuning a cascade with the Nichols chart.md",
+      "expressions": 58,
+      "math_cost": 127
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/15 - Cascade control/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/PDC-40 - Dynamic feedforward control.md",
+      "expressions": 35,
+      "math_cost": 79
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/PDC-41 - Static feedforward combined with feedback.md",
+      "expressions": 31,
+      "math_cost": 75
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/PDC-42 - Ratio control and criteria for feedforward.md",
+      "expressions": 13,
+      "math_cost": 22
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/17 - Level control and nonlinear processes/PDC-43 - Level control of an integrating tank.md",
+      "expressions": 42,
+      "math_cost": 66
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/17 - Level control and nonlinear processes/PDC-44 - Nonlinear processes - pH control and gain scheduling.md",
+      "expressions": 27,
+      "math_cost": 59
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/17 - Level control and nonlinear processes/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/18 - Loop interaction and the relative gain array/PDC-45 - Loop interaction and the steady-state gain matrix.md",
+      "expressions": 32,
+      "math_cost": 79
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/18 - Loop interaction and the relative gain array/PDC-46 - The relative gain array and loop pairing.md",
+      "expressions": 84,
+      "math_cost": 201
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/18 - Loop interaction and the relative gain array/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/19 - Control degrees of freedom/PDC-47 - Control degrees of freedom and the vaporiser.md",
+      "expressions": 36,
+      "math_cost": 58
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/19 - Control degrees of freedom/PDC-48 - Designing control for a three-phase separator.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/19 - Control degrees of freedom/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/20 - Flash drum control/PDC-49 - Control of an adiabatic flash drum.md",
+      "expressions": 44,
+      "math_cost": 50
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/20 - Flash drum control/PDC-50 - Control of a non-adiabatic flash.md",
+      "expressions": 2,
+      "math_cost": 2
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/20 - Flash drum control/README.md",
+      "expressions": 0,
+      "math_cost": 0
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/PDC-51 - Control of absorbers and heat exchangers.md",
+      "expressions": 19,
+      "math_cost": 33
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/PDC-52 - Distillation column control schemes.md",
+      "expressions": 9,
+      "math_cost": 9
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/PDC-53 - Plantwide control synthesis and general guidelines.md",
+      "expressions": 3,
+      "math_cost": 3
+    },
+    {
+      "file": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/README.md",
       "expressions": 0,
       "math_cost": 0
     },

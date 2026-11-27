@@ -8,6 +8,8 @@ Where things go (full layout in CLAUDE.md, "Folder layout"): `notes/<NN - subjec
 
 **Current status, 22 October 2026:** all 192 supplied-source short notes are written and reviewed: ET-01–43, AB-01–57, RE-01–27, SEP-01–43 and PDC-01–22. ET and AB retain their 12 and 17 authorised complete sections. RE, SEP and PDC remain short notes awaiting Xavier's merge groups. AB-U13 retains its external-source supplementation qualification, and AB-57 remains optional. RE sections 1–6 and PDC chapters 1–2 are the supplied scope, not the complete courses. Current evidence is recorded on [BOARD](other/work/BOARD.md), in [the ET/AB final review](other/work/FINAL-DELIVERY.md), and in [RE-U2's closure review](other/work/reviews/RE-U2-cross-review-20261022.md). Historical inventories and production recommendations below do not override this status.
 
+**Update, 27 November 2026:** PDC chapters 3–5 and a Nichols chart were supplied. PDC-23–53 (units U9–U21, topics 09–21, labels 72–140) are written and author-verified by Claude; independent cross-review is pending. PDC now covers the full course outline. Record: [PDC-chapters3-5](other/work/progress/PDC-chapters3-5.md).
+
 ## Current note format — 22 October 2026
 
 Xavier requested removal of worked example sections on 20 October, then clarified on 22 October that their useful teaching must survive as ordinary learnable content. Follow the six-section structure in CLAUDE.md without a worked example heading, integrating distinct mechanisms, derivations, useful numerical comparisons and limitations into the appropriate explanatory section. Omit only redundant exercise framing and arithmetic. Both publication editions, existing complete sections and canonical inputs are synchronised with this rule; the recovery audit is in `other/work/progress/teaching-content-recovery-20261022.md`. Preserve equation labels, original PDFs and historical snapshots.
@@ -263,8 +265,12 @@ Added with Xavier's permission on 12 October 2026. The supplied Michaelmas 2026 
 |---|---|---|
 | `PDC MT26 Ch1 v1.pdf` | 10 | Introduction; regulator/servo objectives; feedback and feedforward; control objectives; distillation and CSTR variable-identification examples; dynamic balances |
 | `PDC MT26 Ch2 v1.pdf` | 32 | Dynamics of linear systems: material/energy balances; transfer functions and deviation variables; first-order lags, integrators and dead time; second-order responses; block diagrams; MIMO; poles, zeros and stability; steady-state gain; linearisation |
+| `PDC MT26 Ch3 v1.pdf` | 40 | Feedback control: P/PI/PID on the three-tank mixer; gain units, action sign, windup, derivative kick; frequency response and Bode plots; Bode criterion, margins, Nyquist sketch; performance criteria; Ziegler–Nichols and Cohen–Coon tuning; loop hardware, sensors, valves, P&ID letters |
+| `PDC MT26 Ch4 v1.pdf` | 28 | Advanced control: cascade (with Nichols-chart tuning), dynamic and static feedforward, ratio control, level control, nonlinear processes and pH, interaction, gain matrix, RGA, predictive control |
+| `PDC MT26 Ch5 v1.pdf` | 17 | Process control strategy: control degrees of freedom, vaporiser, three-phase separator, adiabatic and heated flash, absorbers, heat exchangers, distillation schemes, plantwide guidelines |
+| `Nichols chart.pdf` | 1 | Rotated scan of the Nichols chart used in the chapter 4 cascade example |
 
-The chapter 1 outline identifies three later sections that are **not supplied**: section 3, Feedback Controller Design (PID, frequency response, stability and tuning); section 4, Advanced Control Systems (cascade, feedforward, ratio and nonlinear control); and section 5, Process Control Systems Design (multivariable and whole-plant control). Introductory feedback/feedforward discussion in chapter 1 does not replace these missing sections. Do not present chapters 1–2 as a complete course.
+The chapter 1 outline lists three later sections: feedback controller design, advanced control systems and process control systems design. They were supplied on 27 November 2026 as chapters 3–5, so the five chapters now cover the course outline.
 
 ### 6.2 Provisional units and teaching order
 
@@ -280,9 +286,19 @@ PDC-U1–U8 were written and independently reviewed on 12 October 2026 as **PDC-
 | PDC-U6 | Multiple-input multiple-output models | Ch2 p20–23 | Transfer-function matrices; boiler mass/energy balances; reacting CSTR with coupled component balances |
 | PDC-U7 | Poles, zeros, stability and steady-state gain | Ch2 p23–27 | Distinct/repeated/complex poles; impulse response and stability; zeros and transient shape; final-value theorem and its validity conditions |
 | PDC-U8 | Linearisation around an operating point | Ch2 p27–32 | Taylor expansion and deviation variables; first-/second-order kinetics comparison; nonlinear tank-level example; three-tank mixing process and response |
-| PDC-U9 | Feedback controller design | Section 3, missing | Await source; do not fix note scope or page ranges |
-| PDC-U10 | Advanced control systems | Section 4, missing | Await source; do not fix note scope or page ranges |
-| PDC-U11 | Process control systems design | Section 5, missing | Await source; do not fix note scope or page ranges |
+| PDC-U9 | Feedback loops and proportional control | Ch3 p1–6, 10–11, 20–21 | PDC-23–24 |
+| PDC-U10 | Integral and derivative action | Ch3 p7–15 | PDC-25–27 |
+| PDC-U11 | Frequency response and Bode plots | Ch3 p15–20 | PDC-28–29 |
+| PDC-U12 | Frequency-domain stability | Ch3 p20–26, 34 | PDC-30–32 |
+| PDC-U13 | Controller tuning | Ch3 p27–34 | PDC-33–35 |
+| PDC-U14 | Control-loop hardware | Ch3 p35–40 | PDC-36–37 |
+| PDC-U15 | Cascade control | Ch4 p1–7, Nichols chart | PDC-38–39 |
+| PDC-U16 | Feedforward and ratio control | Ch4 p7–16 | PDC-40–42 |
+| PDC-U17 | Level control and nonlinear processes | Ch4 p16–20 | PDC-43–44 |
+| PDC-U18 | Loop interaction and the relative gain array | Ch4 p20–28 | PDC-45–46 |
+| PDC-U19 | Control degrees of freedom | Ch5 p1–5 | PDC-47–48 |
+| PDC-U20 | Flash drum control | Ch5 p6–11 | PDC-49–50 |
+| PDC-U21 | Control strategies for units and plants | Ch5 p11–17 | PDC-51–53 |
 
 Shared boundary pages introduce the next topic and do not require duplicate notes. Lead with the physical system, derive its ODE, take the Laplace transform, then explain what the poles mean. Distinguish an integrator from a self-regulating lag and dead time from a time constant. Read source equations and plots visually, verify quantitative claims and response curves in Python, and consult external university/textbook sources per topic. Keep short notes separate until Xavier specifies a merge group; claim writing work and record verification in `other/work/BOARD.md` when production begins.
 

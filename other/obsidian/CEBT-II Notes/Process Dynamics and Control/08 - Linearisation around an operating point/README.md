@@ -11,3 +11,4 @@ Author verification and independent cross-review are complete. These short notes
 - [PDC-22: Three-tank mixing: valve linearisation and step response](<PDC-22 - Three-tank mixing — valve linearisation and step response.md>)
 
 [Previous topic](<../07 - Poles, zeros, stability and steady-state gain/README.md>)
+[Next topic](<../09 - Feedback loops and proportional control/README.md>)

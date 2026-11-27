@@ -1,15 +1,15 @@
 {
   "reading": {
-    "markdown_files": 31,
-    "links": 234,
-    "figures": 10
+    "markdown_files": 75,
+    "links": 620,
+    "figures": 65
   },
   "obsidian": {
-    "markdown_files": 31,
-    "links": 234,
-    "figures": 10
+    "markdown_files": 75,
+    "links": 620,
+    "figures": 65
   },
-  "equations": 71,
+  "equations": 140,
   "manifest": [
     {
       "path": "notes/03 - Process Dynamics and Control/01 - Control objectives, variables and dynamic modelling/PDC-01 - Control objectives, feedback and feedforward.md",
@@ -100,6 +100,130 @@
       "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/08 - Linearisation around an operating point/PDC-22 - Three-tank mixing \u2014 valve linearisation and step response.md"
     },
     {
+      "path": "notes/03 - Process Dynamics and Control/09 - Feedback loops and proportional control/PDC-23 - Closed-loop block diagrams and the characteristic equation.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/09 - Feedback loops and proportional control/PDC-23 - Closed-loop block diagrams and the characteristic equation.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/09 - Feedback loops and proportional control/PDC-24 - Proportional control, offset and the stability limit.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/09 - Feedback loops and proportional control/PDC-24 - Proportional control, offset and the stability limit.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/PDC-25 - Proportional-integral control and zero offset.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/10 - Integral and derivative action/PDC-25 - Proportional-integral control and zero offset.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/PDC-26 - PID control, derivative kick and reset windup.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/10 - Integral and derivative action/PDC-26 - PID control, derivative kick and reset windup.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/PDC-27 - Controller gain units, proportional band and direct or reverse action.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/10 - Integral and derivative action/PDC-27 - Controller gain units, proportional band and direct or reverse action.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/11 - Frequency response and Bode plots/PDC-28 - The frequency response theorem.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/11 - Frequency response and Bode plots/PDC-28 - The frequency response theorem.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/11 - Frequency response and Bode plots/PDC-29 - Bode plots of standard elements.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/11 - Frequency response and Bode plots/PDC-29 - Bode plots of standard elements.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/PDC-30 - The Bode stability criterion and ultimate gain.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/12 - Frequency-domain stability/PDC-30 - The Bode stability criterion and ultimate gain.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/PDC-31 - Gain margin and phase margin.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/12 - Frequency-domain stability/PDC-31 - Gain margin and phase margin.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/PDC-32 - The Nyquist stability criterion.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/12 - Frequency-domain stability/PDC-32 - The Nyquist stability criterion.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/13 - Controller tuning/PDC-33 - Dynamic performance criteria.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/13 - Controller tuning/PDC-33 - Dynamic performance criteria.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/13 - Controller tuning/PDC-34 - Ziegler\u2013Nichols ultimate-gain tuning.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/13 - Controller tuning/PDC-34 - Ziegler\u2013Nichols ultimate-gain tuning.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/13 - Controller tuning/PDC-35 - Cohen\u2013Coon tuning from the process reaction curve.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/13 - Controller tuning/PDC-35 - Cohen\u2013Coon tuning from the process reaction curve.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/14 - Control-loop hardware/PDC-36 - Anatomy of a control loop and process sensors.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/14 - Control-loop hardware/PDC-36 - Anatomy of a control loop and process sensors.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/14 - Control-loop hardware/PDC-37 - Control valves, controllers and instrumentation diagrams.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/14 - Control-loop hardware/PDC-37 - Control valves, controllers and instrumentation diagrams.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/15 - Cascade control/PDC-38 - Cascade control - structure and closed-loop algebra.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/15 - Cascade control/PDC-38 - Cascade control - structure and closed-loop algebra.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/15 - Cascade control/PDC-39 - Tuning a cascade with the Nichols chart.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/15 - Cascade control/PDC-39 - Tuning a cascade with the Nichols chart.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/PDC-40 - Dynamic feedforward control.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/16 - Feedforward and ratio control/PDC-40 - Dynamic feedforward control.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/PDC-41 - Static feedforward combined with feedback.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/16 - Feedforward and ratio control/PDC-41 - Static feedforward combined with feedback.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/PDC-42 - Ratio control and criteria for feedforward.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/16 - Feedforward and ratio control/PDC-42 - Ratio control and criteria for feedforward.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/17 - Level control and nonlinear processes/PDC-43 - Level control of an integrating tank.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/17 - Level control and nonlinear processes/PDC-43 - Level control of an integrating tank.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/17 - Level control and nonlinear processes/PDC-44 - Nonlinear processes - pH control and gain scheduling.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/17 - Level control and nonlinear processes/PDC-44 - Nonlinear processes - pH control and gain scheduling.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/18 - Loop interaction and the relative gain array/PDC-45 - Loop interaction and the steady-state gain matrix.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/18 - Loop interaction and the relative gain array/PDC-45 - Loop interaction and the steady-state gain matrix.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/18 - Loop interaction and the relative gain array/PDC-46 - The relative gain array and loop pairing.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/18 - Loop interaction and the relative gain array/PDC-46 - The relative gain array and loop pairing.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/19 - Control degrees of freedom/PDC-47 - Control degrees of freedom and the vaporiser.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/19 - Control degrees of freedom/PDC-47 - Control degrees of freedom and the vaporiser.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/19 - Control degrees of freedom/PDC-48 - Designing control for a three-phase separator.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/19 - Control degrees of freedom/PDC-48 - Designing control for a three-phase separator.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/20 - Flash drum control/PDC-49 - Control of an adiabatic flash drum.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/20 - Flash drum control/PDC-49 - Control of an adiabatic flash drum.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/20 - Flash drum control/PDC-50 - Control of a non-adiabatic flash.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/20 - Flash drum control/PDC-50 - Control of a non-adiabatic flash.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/PDC-51 - Control of absorbers and heat exchangers.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/21 - Control strategies for units and plants/PDC-51 - Control of absorbers and heat exchangers.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/PDC-52 - Distillation column control schemes.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/21 - Control strategies for units and plants/PDC-52 - Distillation column control schemes.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/PDC-53 - Plantwide control synthesis and general guidelines.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/21 - Control strategies for units and plants/PDC-53 - Plantwide control synthesis and general guidelines.md"
+    },
+    {
       "path": "notes/03 - Process Dynamics and Control/01 - Control objectives, variables and dynamic modelling/README.md",
       "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/01 - Control objectives, variables and dynamic modelling/README.md"
     },
@@ -130,6 +254,58 @@
     {
       "path": "notes/03 - Process Dynamics and Control/08 - Linearisation around an operating point/README.md",
       "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/08 - Linearisation around an operating point/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/09 - Feedback loops and proportional control/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/09 - Feedback loops and proportional control/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/10 - Integral and derivative action/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/10 - Integral and derivative action/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/11 - Frequency response and Bode plots/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/11 - Frequency response and Bode plots/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/12 - Frequency-domain stability/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/12 - Frequency-domain stability/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/13 - Controller tuning/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/13 - Controller tuning/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/14 - Control-loop hardware/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/14 - Control-loop hardware/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/15 - Cascade control/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/15 - Cascade control/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/16 - Feedforward and ratio control/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/16 - Feedforward and ratio control/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/17 - Level control and nonlinear processes/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/17 - Level control and nonlinear processes/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/18 - Loop interaction and the relative gain array/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/18 - Loop interaction and the relative gain array/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/19 - Control degrees of freedom/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/19 - Control degrees of freedom/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/20 - Flash drum control/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/20 - Flash drum control/README.md"
+    },
+    {
+      "path": "notes/03 - Process Dynamics and Control/21 - Control strategies for units and plants/README.md",
+      "obsidian": "other/obsidian/CEBT-II Notes/Process Dynamics and Control/21 - Control strategies for units and plants/README.md"
     },
     {
       "path": "notes/03 - Process Dynamics and Control/README.md",
