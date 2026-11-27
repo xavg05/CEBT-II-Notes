@@ -8,9 +8,10 @@ import re,json,shutil,tempfile,hashlib,zipfile
 import pymupdf
 ROOT=Path(__file__).resolve().parents[3]
 from check_inline_math import check_files
+from subject_paths import reading_dir
 check_files(p for base in [ROOT/'other/work/drafts', ROOT/'other/work/archive/reviewed-units'] for p in base.rglob('*.md'))
 WORK=ROOT/'other/work';SUBJECT='Process Dynamics and Control'
-DRAFT=WORK/'drafts'/SUBJECT;READ=ROOT/'notes'/SUBJECT
+DRAFT=WORK/'drafts'/SUBJECT;READ=reading_dir(SUBJECT)
 EXPORT=ROOT/'other/obsidian/CEBT-II Notes'/SUBJECT
 META=json.loads((WORK/'scratch/pdc/note-manifest.json').read_text(encoding='utf-8'))
 TOPICS={1:('Control objectives, variables and dynamic modelling','Choose the control objective and process boundary, identify variables, then close the dynamic balances.'),2:('Physical balances and first-order dynamics','Derive mixing, reaction and thermal dynamics from stored mass and energy. Keep variable volume and finite pulses explicit.'),3:('Transfer functions and elementary responses','Subtract a steady baseline, transform zero-state balances, and distinguish self-regulating lags, integrators and transport delay.'),4:('Second-order dynamics and damping','Connect two dynamic states to a pole pair, then derive damping regimes, step response and measurable oscillation features.'),5:('Combining process elements','Multiply series responses, sum signed contributions, and treat branches as copies of information.'),6:('Multiple-input multiple-output models','Use matrix rows for outputs and columns for inputs. Verify coupled balances by checking conserved totals.'),7:('Poles, zeros, stability and steady-state gain','Interpret free modes and forced-response shape separately, then check final-value conditions before computing steady gain.'),8:('Linearisation around an operating point','Expand nonlinear balances at a consistent equilibrium and compare the local model with exact finite-step behaviour.')}

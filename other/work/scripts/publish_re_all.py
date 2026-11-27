@@ -11,11 +11,12 @@ from pathlib import Path
 import hashlib, json, os, re, shutil, tempfile
 from urllib.parse import unquote, urlsplit
 import pymupdf
+from subject_paths import reading_folder, write_root_indexes
 
 ROOT = Path(os.environ.get('RE_ROOT') or Path(__file__).resolve().parents[3])
 SUBJECT = 'Reaction Engineering II'
 DRAFT = ROOT / 'other/work/drafts' / SUBJECT
-READ = ROOT / 'notes' / SUBJECT
+READ = ROOT / 'notes' / reading_folder(SUBJECT)
 NATIVE = ROOT / 'other/obsidian/CEBT-II Notes' / SUBJECT
 
 RENAME = {f'RE-S{s}-{n:02d}': f'RE-{i:02d}' for i, (s, n) in enumerate(
@@ -151,7 +152,7 @@ for folder, ids, blurb in TOPICS:
         content = nav + '\n\n<!-- note-content:start -->\n' + read(p).rstrip() + '\n<!-- note-content:end -->\n\n' + nav + '\n'
         write(NATIVE / folder / p.name, content)
         write(READ / folder / p.name, github(content))
-        entries.append({'id': p.name[:5], 'path': str((READ / folder / p.name).relative_to(ROOT)),
+        entries.append({'id': p.name[:5], 'path': (READ / folder / p.name).relative_to(ROOT).as_posix(),
                         'obsidian': str((NATIVE / folder / p.name).relative_to(ROOT))})
     number_, title = folder.split(' - ', 1)
     first, last = paths[0].name[:5], paths[-1].name[:5]
@@ -184,15 +185,9 @@ index += ('\n## Scope and conventions\n\n'
 for base in (READ, NATIVE):
     write(base / 'README.md', index)
 
-# Root indexes: replace the subject bullet only.
-bullet = (f'- [Reaction Engineering II](<Reaction Engineering II/README.md>) — 11 topics, RE-01–27; '
-          'supplied sections 1–6. Sections 7 and 8 await sources.')
-for p in (ROOT / 'notes/README.md', ROOT / 'other/obsidian/CEBT-II Notes/README.md'):
-    if p.exists():
-        text = read(p)
-        text, count = re.subn(r'^- \[Reaction Engineering II\]\(.*$', bullet, text, flags=re.M)
-        assert count == 1, p
-        write(p, text)
+# Root indexes: all subjects, numbered reading folders (descriptions live in subject_paths.py).
+if not os.environ.get('RE_ROOT'):
+    write_root_indexes()
 
 # Figures: mirror notes/figs exactly for RE images.
 for p in (NATIVE / 'figs').glob('RE-*.png'):

@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import katex from '../tools/math/node_modules/katex/dist/katex.mjs';
 import {marked} from '../tools/math/node_modules/marked/lib/marked.esm.js';
+import {nativePathFor} from './subject_paths.mjs';
 
 const base='notes';
 const out='other/work/scratch/finalisation-20261022/render';fs.mkdirSync(out,{recursive:true});
@@ -14,7 +15,7 @@ const key=s=>s.replace(/\\tag\{\d+\}/g,'').trim().replace(/\r\n/g,'\n').replace(
 const results=[],failures=[];let expressions=0,links=0,figures=new Set();
 for(const file of files){
  const text=fs.readFileSync(file,'utf8');
- const native=path.join('other/obsidian/CEBT-II Notes',path.relative(base,file));
+ const native=nativePathFor(file);
  const nt=fs.existsSync(native)?fs.readFileSync(native,'utf8'):'';
  if(!nt)failures.push({file,error:'Missing native mirror'});
  const g=[...text.matchAll(gm)].map(m=>m[1]??m[2]);

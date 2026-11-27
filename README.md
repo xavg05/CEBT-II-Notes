@@ -2,11 +2,12 @@
 
 Lecture notes in chronological topic folders. As of 22 October 2026, all 192 short notes that can be written from the supplied sources are reviewed: ET 43, AB 57, RE 27, SEP 43 and PDC 22. Equilibrium Thermodynamics and Advanced Biotechnology also have 29 authorised complete-section versions. Reaction Engineering II covers supplied sections 1–6; Process Dynamics and Control covers chapters 1–2; Separations II covers all four supplied handouts. Later RE and Control sections await sources, and complete-section grouping for RE, SEP and PDC awaits Xavier's merge groups.
 
-- [Equilibrium Thermodynamics](<notes/Equilibrium Thermodynamics/README.md>) — 12 topics, 43 small notes.
-- [Advanced Biotechnology](<notes/Advanced Biotechnology/README.md>) — 17 topics, 57 small notes, including optional condensates.
-- [Reaction Engineering II](<notes/Reaction Engineering II/README.md>) — 11 topics, 27 reviewed small notes, RE-01–27; supplied sections 1–6. Sections 7 and 8 await sources.
-- [Process Dynamics and Control](<notes/Process Dynamics and Control/README.md>) — 8 topics, PDC-01–22 reviewed; supplied chapters 1–2.
-- [Separations II](<notes/Separations II/README.md>) — 4 topics, SEP-01–43 reviewed; four supplied handouts.
+- [Equilibrium Thermodynamics](<notes/02 - Equilibrium Thermodynamics/README.md>) — 12 topics, 43 small notes.
+- [Advanced Biotechnology](<notes/01 - Advanced Biotechnology/README.md>) — 17 topics, 57 small notes, including optional condensates.
+- [Reaction Engineering II](<notes/04 - Reaction Engineering II/README.md>) — 11 topics, 27 reviewed small notes, RE-01–27; supplied sections 1–6. Sections 7 and 8 await sources.
+- [Process Dynamics and Control](<notes/03 - Process Dynamics and Control/README.md>) — 8 topics, PDC-01–22 reviewed; supplied chapters 1–2.
+- [Separations II](<notes/05 - Separations II/README.md>) — 4 topics, SEP-01–43 reviewed; four supplied handouts.
+- [Extras](notes/extras/) — supervision example-sheet write-ups and other supplementary notes.
 - [All notes](notes/README.md).
 
 ## Folder layout
@@ -17,27 +18,28 @@ CLAUDE.md
 PLAN.md
 README.md
 notes/
-  Equilibrium Thermodynamics/
-    01 - Foundations .../
-      README.md
-      ET-01 - ...md
-      ET-02 - ...md
-      Complete section.md
-    02 - Fugacity/
-    ...
-    figs/
-  Advanced Biotechnology/
+  01 - Advanced Biotechnology/
     01 - Nucleic acids .../
+      README.md
+      AB-01 - ...md
+      AB-02 - ...md
+      Complete section.md
+    02 - DNA synthesis and gene assembly/
     ...
     figs/
+  02 - Equilibrium Thermodynamics/
+  03 - Process Dynamics and Control/
+  04 - Reaction Engineering II/
+  05 - Separations II/
+  extras/<subject>/      supervision write-ups
 other/
   obsidian/
-    CEBT-II Notes/       same subject/topic tree, native Obsidian maths
+    CEBT-II Notes/       same subject/topic tree, native Obsidian maths, plain subject names, Extras/
   work/                 reviews, progress, scripts, scratch and historical snapshots
   sources/              original PDFs by subject
 ```
 
-All figures for a subject live together in its `figs/` folder. The small notes and complete sections share them. There is no separate `merged/` or root `out/` folder.
+Subject folders under `notes/` carry a number for manual ordering; scripts locate them through `other/work/scripts/subject_paths.py`, so renumbering a folder needs no script change. All figures for a subject live together in its `figs/` folder. The small notes and complete sections share them. There is no separate `merged/` or root `out/` folder.
 
 ## Obsidian
 

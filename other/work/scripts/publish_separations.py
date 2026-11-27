@@ -9,9 +9,10 @@ from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[3]
 from check_inline_math import check_files
+from subject_paths import reading_dir
 check_files(p for base in [ROOT/'other/work/drafts', ROOT/'other/work/archive/reviewed-units'] for p in base.rglob('*.md'))
 WORK=ROOT/'other/work';SCRATCH=WORK/'scratch/separations'
-DRAFT=WORK/'drafts/Separations II';READ=ROOT/'notes/Separations II'
+DRAFT=WORK/'drafts/Separations II';READ=reading_dir('Separations II')
 EXPORT=ROOT/'other/obsidian/CEBT-II Notes/Separations II'
 TITLES={1:'Introduction and absorption',2:'Drying of solids',3:'Membrane separations',4:'Adsorption and chromatography'}
 MATH=re.compile(r'(?<!\\)\$\$([\s\S]*?)(?<!\\)\$\$|(?<!\\)\$((?:\\.|[^$])*?)(?<!\\)\$')
@@ -59,6 +60,17 @@ for u in TITLES:
             return '!['+m[1]+'](../figs/'+figure_map[old]+')'
         text=FIGREF.sub(figure,text)
         notes.append({'number':n,'unit':u,'title':title,'filename':filename,'draft':str(p.relative_to(ROOT)).replace('\\','/'),'text':text})
+
+# Guard: the published notes keep reviewed labels (e.g. 140 was retired when worked
+# examples were removed), but this publisher renumbers drafts continuously. Refuse to
+# overwrite published labels until the drafts carry the reviewed numbering.
+for item in notes:
+    old=EXPORT/folder(item['unit'])/item['filename']
+    if old.exists():
+        before=re.findall(r'\\tag\{(\d+)\}',old.read_text(encoding='utf-8'));after=re.findall(r'\\tag\{(\d+)\}',item['text'])
+        if before!=after:
+            raise SystemExit(f"publish_separations: would relabel {item['filename']} {before[:3]}... -> {after[:3]}...; "
+                             'drafts are out of step with the reviewed labels. Nothing was written.')
 
 reviewed=all((SCRATCH/f'U{u}/review-passed').exists() for u in TITLES)
 status='Author verification and independent cross-review are complete.' if reviewed else 'Author verification is complete; independent cross-review is in progress.'
@@ -122,7 +134,7 @@ with tempfile.TemporaryDirectory(prefix='sep-portable-') as temp:
     assert validate(relocated)==result['obsidian']
 result['portable_relocation_pass']=True
 for item in json.loads((SCRATCH/'source-manifest.json').read_text(encoding='utf-8')):
-    assert hashlib.sha256((ROOT/item['source']).read_bytes()).hexdigest()==item['sha256']
+    assert hashlib.sha256((ROOT/item['source'].replace('\\','/')).read_bytes()).hexdigest()==item['sha256']
 result['source_hashes_unchanged']=True
 (SCRATCH/'publish-validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8', newline='\n')
 (SCRATCH/'note-manifest.json').write_text(json.dumps([{k:v for k,v in x.items() if k!='text'} for x in notes],indent=2),encoding='utf-8', newline='\n')

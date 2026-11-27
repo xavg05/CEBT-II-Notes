@@ -68,3 +68,5 @@
 | Teaching-content recovery: ET, AB, RE, SEP, PDC | codex | reviewed | user-authorised 2026-10-22; 186-note audit, useful teaching preserved within ordinary sections; five-subject cross-review and both-edition/portable checks pass; progress/teaching-content-recovery-20261022.md |
 
 | Repository finalisation 2026-10-22 | codex | reviewed | all 192 supplied-source notes reviewed; RE-U2 fixes and all-subject checks closed; bookkeeping reconciled; progress/repository-finalisation-20261022.md |
+
+| Numbered subject folders: scripts and docs | claude | reviewed | 27 Nov; subject_paths.py/.mjs; all publishers byte-identical on rerun; SEP publisher guarded (drafts would relabel from 140); all checkers pass |

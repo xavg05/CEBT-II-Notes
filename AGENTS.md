@@ -9,10 +9,12 @@ This workspace may be worked on by two agents in parallel: Claude Code and Codex
 If the two disagree, or anything is unclear, ask me.
 
 ## Where files go
-The layout is in CLAUDE.md ("Folder layout"). The user changed it on 12 October 2026:
-- `notes/<subject>/<NN - topic>/`: small numbered notes, a topic README and `Complete section.md`.
-- `notes/<subject>/figs/`: all figures for that subject, shared across its topics.
-- `other/obsidian/CEBT-II Notes/`: the same subject/topic tree with native Obsidian maths.
+The layout is in CLAUDE.md ("Folder layout"). The user changed it on 12 October 2026 and numbered the subject folders on 26 October 2026:
+- `notes/<NN - subject>/<NN - topic>/`: small numbered notes, a topic README and `Complete section.md`.
+- `notes/<NN - subject>/figs/`: all figures for that subject, shared across its topics.
+- `notes/extras/<subject>/`: supervision write-ups and other supplementary notes.
+- `other/obsidian/CEBT-II Notes/`: the same subject/topic tree with native Obsidian maths, using plain subject names, plus `Extras/<subject>/`.
+- Resolve subject folders in scripts through `other/work/scripts/subject_paths.py` / `.mjs`; never hard-code `notes/<subject>`.
 - `other/work/`: ownership, reviews, drafts, progress, scripts, scratch and preserved production snapshots.
 - `other/sources/<subject>/`: original PDFs. Do not change their contents.
 - `PLAN.md`, `README.md`, `AGENTS.md` and `CLAUDE.md` remain at the repository root.

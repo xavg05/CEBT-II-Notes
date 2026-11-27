@@ -2,10 +2,14 @@
 
 The requested reorganisation is complete. Main reading starts at [notes/README.md](../../notes/README.md); the native copy starts at [the Obsidian index](<../obsidian/CEBT-II Notes/README.md>).
 
-## Current structure
+## Numbered subject folders — 26 October and 27 November 2026
 
-- `notes/Equilibrium Thermodynamics/`: 12 numbered topic folders with 43 small notes.
-- `notes/Advanced Biotechnology/`: 17 numbered topic folders with 57 small notes.
+On 26 October 2026 Xavier numbered the reading-edition subject folders for manual ordering: `notes/01 - Advanced Biotechnology/`, `02 - Equilibrium Thermodynamics/`, `03 - Process Dynamics and Control/`, `04 - Reaction Engineering II/` and `05 - Separations II/`, plus `notes/extras/<subject>/`. The Obsidian mirror keeps plain subject names and `Extras/<subject>/`. On 27 November 2026 the publishers and checkers were moved onto `other/work/scripts/subject_paths.py` (`subject_paths.mjs` for Node), which finds each numbered folder on disk and writes both all-subject indexes. Rerunning every publisher reproduced all notes byte for byte; `publish_separations.py` now refuses to run while its drafts would renumber the reviewed SEP labels from (140) onward. The description below of the 12 October reorganisation is historical; read its `notes/<subject>` paths as the numbered folders.
+
+## Current structure (12 October reorganisation)
+
+- `notes/02 - Equilibrium Thermodynamics/`: 12 numbered topic folders with 43 small notes.
+- `notes/01 - Advanced Biotechnology/`: 17 numbered topic folders with 57 small notes.
 - Every topic contains a README overview, its small notes and `Complete section.md`.
 - All 180 figures are shared by subject in `notes/<subject>/figs/`, not duplicated into individual topics.
 - `other/obsidian/CEBT-II Notes/` mirrors that organisation with standard dollar-delimited math. Copy the whole folder, or a whole subject folder including its topic folders and `figs/`, into the vault.
@@ -33,8 +37,10 @@ Run from the repository root:
 python3 other/work/scripts/build_notes.py
 python3 other/work/scripts/verify_layout.py
 node other/work/scripts/check_notes.mjs
+node other/work/scripts/check_all_subject_math.mjs
+node other/work/scripts/check_all_reading_notes.mjs
 ```
 
-The publisher reads `other/work/archive/reviewed-units/<subject>/`. The JavaScript checks use the existing local KaTeX and marked dependencies under the ignored tools directory. The local ZIP `other/obsidian/CEBT-II-Obsidian.zip` is generated rather than tracked.
+The publisher reads `other/work/archive/reviewed-units/<subject>/`. The JavaScript checks use local KaTeX and marked under the ignored `other/work/tools/math/` directory (`npm install --prefix other/work/tools/math katex@0.16.11 marked@12.0.2`). The publishers need PyMuPDF, and `publish_separations.py` also needs Pillow. The local ZIP `other/obsidian/CEBT-II-Obsidian.zip` is generated rather than tracked.
 
 Earlier scratch scripts and manifests use their original production paths and are retained as historical evidence. The file-move and preservation records are in `scratch/reorganize-layout/`.

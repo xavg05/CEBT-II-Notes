@@ -23,7 +23,7 @@ Xavier is strong on Year 1–2 material. Assume it, and do not re-derive it. Sta
 
 ### Folder layout
 
-The user requested this subject/topic layout on 12 October 2026:
+The user requested this subject/topic layout on 12 October 2026, and numbered the subject folders under `notes/` for manual ordering on 26 October 2026:
 
 ```
 CEBT-II-notes/
@@ -33,21 +33,26 @@ CEBT-II-notes/
 ├── README.md
 ├── notes/
 │   ├── README.md
-│   ├── Equilibrium Thermodynamics/
+│   ├── 01 - Advanced Biotechnology/
 │   │   ├── README.md
-│   │   ├── 01 - Foundations .../
+│   │   ├── 01 - Nucleic acids .../
 │   │   │   ├── README.md
-│   │   │   ├── ET-01 - ...md
+│   │   │   ├── AB-01 - ...md
 │   │   │   ├── ...
 │   │   │   └── Complete section.md
 │   │   ├── ...
 │   │   └── figs/
-│   └── Advanced Biotechnology/
-│       ├── numbered topic folders with small notes and Complete section.md
-│       └── figs/
+│   ├── 02 - Equilibrium Thermodynamics/
+│   ├── 03 - Process Dynamics and Control/
+│   ├── 04 - Reaction Engineering II/
+│   ├── 05 - Separations II/
+│   │   (each: numbered topic folders with small notes, README, Complete section.md once merged; shared figs/)
+│   └── extras/
+│       └── <subject>/        supervision write-ups and other supplementary notes
 └── other/
     ├── obsidian/
-    │   └── CEBT-II Notes/    portable mirror using standard maths
+    │   └── CEBT-II Notes/    portable mirror using standard maths; plain subject
+    │                         names (no NN prefix) plus Extras/<subject>/
     ├── sources/             original PDFs, one folder per subject
     └── work/
         ├── BOARD.md
@@ -59,11 +64,12 @@ CEBT-II-notes/
         └── scratch/
 ```
 
-- A new course gets its own subject folder under `notes/`, chronological topic folders inside it, and a source folder under `other/sources/`.
+- A new course gets its own numbered subject folder under `notes/` (`NN - <subject>`), chronological topic folders inside it, and a source folder under `other/sources/`. The Obsidian mirror uses the plain subject name.
+- Scripts must resolve subject folders through `other/work/scripts/subject_paths.py` (or `subject_paths.mjs`), never by hard-coding `notes/<subject>`. It finds the numbered folder on disk, so Xavier can renumber subjects by hand, and it writes both all-subject indexes (`write_root_indexes()`); update a subject's index description there when its note count changes.
 - Small notes and complete sections share the subject’s `figs/`; notes inside a topic link with `../figs/<filename>.png`.
 - Do not create a separate `merged/` folder or root `out/` folder. Put non-deliverables in `other/work/`.
 - Never modify source PDF contents. The explicit user-requested relocation into `other/sources/` is complete.
-- Keep reviewed source text in native Markdown, and publish GitHub-compatible maths for `notes/` plus standard dollar-delimited maths for the Obsidian mirror. The current publisher is `other/work/scripts/build_notes.py`; earlier scratch publishers are historical and use the old layout.
+- Keep reviewed source text in native Markdown, and publish GitHub-compatible maths for `notes/` plus standard dollar-delimited maths for the Obsidian mirror. Current publishers: `build_notes.py` (ET, AB), `publish_re_all.py` (RE), `publish_pdc.py` (PDC), `publish_separations.py` (SEP) and `publish_extras.py` (extras), all in `other/work/scripts/`. `publish_separations.py` currently refuses to run because its drafts renumber labels from (140) onward, while the reviewed notes deliberately skip (140); bring the drafts into line before using it. Earlier scratch publishers are historical and use old layouts.
 
 ## 3. Required structure of every note
 
@@ -155,7 +161,7 @@ When Xavier gives you a group of short notes with a line saying which belong tog
 
 ## 9. Delivery
 
-- Small notes and complete sections go in `notes/<subject>/<NN - topic>/`; figures go in `notes/<subject>/figs/` with relative links. There is no separate merged folder.
+- Small notes and complete sections go in `notes/<NN - subject>/<NN - topic>/`; figures go in `notes/<NN - subject>/figs/` with relative links. Supervision write-ups go in `notes/extras/<subject>/`. There is no separate merged folder.
 - The native Obsidian export mirrors this structure under `other/obsidian/CEBT-II Notes/`. The user copies this whole folder, or a subject folder with all its topics and figures, into the vault themselves.
 - Work files stay in `other/work/`; the plan and repository README stay at the root.
 - Validate figure links, mathematical rendering and the portable export after moving it into a different folder. Report exactly what was checked; do not imply an Obsidian runtime check if the app was not opened.

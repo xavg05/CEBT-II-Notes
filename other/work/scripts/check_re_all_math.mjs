@@ -3,10 +3,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import katex from '../tools/math/node_modules/katex/dist/katex.mjs';
+import {readingDir} from './subject_paths.mjs';
 
 const root = process.argv[2] ?? '.';
 const subject = 'Reaction Engineering II';
-const readDir = path.join(root, 'notes', subject);
+const readDir = readingDir(subject, root);
 const nativeDir = path.join(root, 'other/obsidian/CEBT-II Notes', subject);
 const github = /^```math\n([\s\S]*?)\n```|(?<!\\)\$`([^`]*?)`\$/gm;
 const native = /(?<!\\)\$\$([\s\S]*?)(?<!\\)\$\$|(?<!\\)\$((?:\\.|[^$])*?)(?<!\\)\$/g;

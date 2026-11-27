@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import katex from '../scratch/codex-github-navigation/tools/node_modules/katex/dist/katex.mjs';
-import {marked} from '../scratch/codex-github-navigation/tools/node_modules/marked/lib/marked.esm.js';
+import katex from '../tools/math/node_modules/katex/dist/katex.mjs';
+import {marked} from '../tools/math/node_modules/marked/lib/marked.esm.js';
 
 const manifest=JSON.parse(fs.readFileSync('other/work/LAYOUT-MANIFEST.json','utf8'));
 const github=/^```math\n([\s\S]*?)\n```|(?<!\\)\$`([^`]*?)`\$/gm;

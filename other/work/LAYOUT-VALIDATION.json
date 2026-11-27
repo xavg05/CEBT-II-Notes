@@ -1,13 +1,13 @@
 {
   "reading": {
-    "markdown_files": 161,
-    "links": 1668,
-    "figures": 180
+    "markdown_files": 281,
+    "links": 2576,
+    "figures": 242
   },
   "obsidian": {
-    "markdown_files": 161,
-    "links": 1665,
-    "figures": 180
+    "markdown_files": 281,
+    "links": 2571,
+    "figures": 242
   },
   "subjects": [
     {
@@ -22,10 +22,10 @@
       "prefix": "AB",
       "small_notes": 57,
       "equations": 134,
-      "figures": 144
+      "figures": 142
     }
   ],
   "zip_relocation_pass": true,
-  "archive_sha256": "cf121adcac4cf26414ed04599d50b8d3c138575cbd838958f2d67f5d45ec880c",
-  "max_page_math_cost": 816
+  "archive_sha256": "15782057b91d70b0df607e736a82ab0fc6c942f85f94c7873ff4c36156ceb4bc",
+  "max_page_math_cost": 747
 }
